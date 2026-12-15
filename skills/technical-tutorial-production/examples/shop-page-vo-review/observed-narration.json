@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.0",
+  "teacher_turns": [
+    {
+      "id": "observed-01",
+      "text": "A catalog that calls find all will dump every product into one response. Three items look fine. Three thousand would not.",
+      "actual_duration_seconds": 7.64
+    },
+    {
+      "id": "observed-02",
+      "text": "That body is a JSON array of the whole catalog, not a page.",
+      "actual_duration_seconds": 4.14
+    },
+    {
+      "id": "observed-03",
+      "text": "Create already has a boundary, list does not. Find all loads every row, which is fine for a seed catalog and fatal once the shop is real.",
+      "actual_duration_seconds": 8.4
+    },
+    {
+      "id": "observed-04",
+      "text": "Spring Data already has Pageable so the request can carry page and size, and Page so the response can carry one slice plus the totals. Those types come from Spring Data, not from a DTO we wrote.",
+      "actual_duration_seconds": 11.07
+    },
+    {
+      "id": "observed-05",
+      "text": "List takes a Pageable, calls find all of that Pageable, and maps each row through ProductResponse, so the entity still does not leave the method.",
+      "actual_duration_seconds": 12.47
+    },
+    {
+      "id": "observed-06",
+      "text": "The HTTP contract becomes a page of ProductResponse, not a list of Product.",
+      "actual_duration_seconds": 5.69
+    },
+    {
+      "id": "observed-07",
+      "text": "Maven has to compile that signature. If it fails, we invented a type the project does not have.",
+      "actual_duration_seconds": 4.43
+    },
+    {
+      "id": "observed-08",
+      "text": "Compile proves the types exist.",
+      "actual_duration_seconds": 3.31
+    },
+    {
+      "id": "observed-09",
+      "text": "It does not yet prove the HTTP slice.",
+      "actual_duration_seconds": 4.19
+    },
+    {
+      "id": "observed-10",
+      "text": "When it is up, we will ask for a slice, not the whole list. Page zero, size two. Predict two items and a total of three.",
+      "actual_duration_seconds": 5.5
+    },
+    {
+      "id": "observed-11",
+      "text": "Two in content, total three, number zero. That is a page, not a shorter array.",
+      "actual_duration_seconds": 3.44
+    },
+    {
+      "id": "observed-12",
+      "text": "Page one, same size, remaining row, same total. If the total dropped, we deleted, we did not slice.",
+      "actual_duration_seconds": 2.79
+    },
+    {
+      "id": "observed-13",
+      "text": "One item, last page, total still three. Slash products is a page. Do not ship find all as the list contract.",
+      "actual_duration_seconds": 7.81
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+cross-check (not in script): whole LabTest class
+
+org.example.qelab.LabTest:...
+
+Time: 22.729
+
+OK (3 tests)
+
+

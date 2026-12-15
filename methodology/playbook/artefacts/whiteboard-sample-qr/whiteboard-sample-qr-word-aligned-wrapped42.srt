@@ -1,0 +1,177 @@
+1
+00:00:00,000 --> 00:00:06,340
+A QR code can lose a visible chunk and
+still give back the exact same message.
+
+2
+00:00:07,200 --> 00:00:11,700
+Our goal is to explain why, then test the
+limit ourselves.
+
+3
+00:00:12,840 --> 00:00:17,520
+Success means predicting when damage is
+survivable, and when it is not.
+
+4
+00:00:18,500 --> 00:00:22,780
+A common guess is that the code simply
+stores the message twice.
+
+5
+00:00:23,620 --> 00:00:24,980
+That guess is wrong.
+
+6
+00:00:25,640 --> 00:00:28,200
+Before any test, make a prediction.
+
+7
+00:00:29,100 --> 00:00:31,000
+Cover fifteen percent of the centre.
+
+8
+00:00:31,680 --> 00:00:32,860
+Does the message survive?
+
+9
+00:00:34,680 --> 00:00:36,640
+Start with the building blocks.
+
+10
+00:00:37,340 --> 00:00:41,300
+Each small square is a module, one cell in
+the grid.
+
+11
+00:00:41,880 --> 00:00:44,860
+The three large squares are finder
+patterns.
+
+12
+00:00:45,460 --> 00:00:49,500
+They tell a scanner where the code is, and
+which way up it sits.
+
+13
+00:00:50,480 --> 00:00:55,560
+Now generate one code at the strongest
+correction level, called H.
+
+14
+00:00:56,280 --> 00:00:58,640
+The message is a short web address.
+
+15
+00:00:59,560 --> 00:01:02,680
+Decoding the clean image returns that
+address
+
+16
+00:01:02,680 --> 00:01:07,060
+exactly, so the test starts from a known
+good code.
+
+17
+00:01:08,040 --> 00:01:11,280
+The protection comes from extra
+mathematical check
+
+18
+00:01:11,280 --> 00:01:14,760
+data, built with Reed Solomon error
+correction.
+
+19
+00:01:14,760 --> 00:01:18,780
+Think of each row in a puzzle carrying a
+checksum.
+
+20
+00:01:19,560 --> 00:01:23,300
+Missing pieces can be rebuilt when enough
+equations survive.
+
+21
+00:01:24,940 --> 00:01:29,440
+Correction level H can rebuild roughly
+thirty percent of the codewords.
+
+22
+00:01:30,380 --> 00:01:34,380
+A codeword is a small group of modules
+carrying data.
+
+23
+00:01:35,380 --> 00:01:38,040
+Thirty percent of codewords
+is not the same as
+
+24
+00:01:38,080 --> 00:01:41,140
+thirty percent of the
+printed area.
+
+25
+00:01:41,140 --> 00:01:45,020
+Cover fifteen percent of the centre with
+white.
+
+26
+00:01:45,560 --> 00:01:50,900
+The finder patterns stay intact, and the
+decoder still returns the full address.
+
+27
+00:01:51,660 --> 00:01:55,420
+The missing modules were rebuilt from the
+surviving check data.
+
+28
+00:01:56,420 --> 00:01:59,620
+Push the white patch to twenty percent of
+the area.
+
+29
+00:02:00,260 --> 00:02:01,980
+This decoder now fails.
+
+30
+00:02:02,720 --> 00:02:08,040
+The extra data has a budget, and this
+damage spends more than the budget allows.
+
+31
+00:02:08,940 --> 00:02:12,760
+Damage location matters as much as damage
+size.
+
+32
+00:02:13,720 --> 00:02:18,360
+Cover a finder pattern instead, and the
+scanner may never locate the grid,
+
+33
+00:02:18,360 --> 00:02:21,840
+even when the data itself is mostly
+present.
+
+34
+00:02:23,040 --> 00:02:24,680
+Check the goal. Prediction:
+
+35
+00:02:25,460 --> 00:02:29,740
+fifteen percent survived, twenty percent
+failed in this test.
+
+36
+00:02:30,400 --> 00:02:33,860
+The reason is check data, not a second
+copy.
+
+37
+00:02:34,640 --> 00:02:39,440
+Try the same test at level L, and predict
+the result before decoding.
+

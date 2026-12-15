@@ -1,0 +1,123 @@
+{
+  "approved": true,
+  "errors": [],
+  "warnings": [
+    "Segment has a high short-sentence ratio (54%)",
+    "Median sentence length is staccato (8 words)",
+    "Measured speech bursts are fast (183.2 wpm)",
+    "Rendered video has a 44.9s silence with no declared silence bridge"
+  ],
+  "metrics": {
+    "words": 247,
+    "sentences": 24,
+    "median_sentence_words": 8.0,
+    "short_sentence_ratio": 0.542,
+    "one_sentence_turn_ratio": 0.385,
+    "longest_short_sentence_run": 5,
+    "turns": 13,
+    "per_turn": [
+      {
+        "id": "observed-01",
+        "words": 21,
+        "sentences": 3,
+        "median_sentence_words": 4,
+        "short_sentence_ratio": 0.667
+      },
+      {
+        "id": "observed-02",
+        "words": 13,
+        "sentences": 1,
+        "median_sentence_words": 13,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "observed-03",
+        "words": 27,
+        "sentences": 2,
+        "median_sentence_words": 13.5,
+        "short_sentence_ratio": 0.5
+      },
+      {
+        "id": "observed-04",
+        "words": 37,
+        "sentences": 2,
+        "median_sentence_words": 18.5,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "observed-05",
+        "words": 25,
+        "sentences": 1,
+        "median_sentence_words": 25,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "observed-06",
+        "words": 13,
+        "sentences": 1,
+        "median_sentence_words": 13,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "observed-07",
+        "words": 18,
+        "sentences": 2,
+        "median_sentence_words": 9.0,
+        "short_sentence_ratio": 0.5
+      },
+      {
+        "id": "observed-08",
+        "words": 5,
+        "sentences": 1,
+        "median_sentence_words": 5,
+        "short_sentence_ratio": 1.0
+      },
+      {
+        "id": "observed-09",
+        "words": 8,
+        "sentences": 1,
+        "median_sentence_words": 8,
+        "short_sentence_ratio": 1.0
+      },
+      {
+        "id": "observed-10",
+        "words": 26,
+        "sentences": 3,
+        "median_sentence_words": 8,
+        "short_sentence_ratio": 0.667
+      },
+      {
+        "id": "observed-11",
+        "words": 15,
+        "sentences": 2,
+        "median_sentence_words": 7.5,
+        "short_sentence_ratio": 1.0
+      },
+      {
+        "id": "observed-12",
+        "words": 18,
+        "sentences": 2,
+        "median_sentence_words": 9.0,
+        "short_sentence_ratio": 0.5
+      },
+      {
+        "id": "observed-13",
+        "words": 21,
+        "sentences": 3,
+        "median_sentence_words": 7,
+        "short_sentence_ratio": 0.667
+      }
+    ],
+    "rhythm": {
+      "measured_turns": 13,
+      "measured_voice_seconds": 80.88,
+      "active_words_per_minute": 183.2,
+      "duration_seconds": 230.88,
+      "silence_events": 14,
+      "total_silence_seconds": 150.027,
+      "speech_or_low_gap_seconds": 80.853,
+      "speech_share": 0.35,
+      "longest_silence_seconds": 44.874
+    }
+  }
+}

@@ -1,0 +1,52 @@
+ok   01-board-hook                      size=(1920, 1080) band_nonwhite=0 corners_white=True accents=['blue'] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   02-board-goal                      size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   03-board-terms                     size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   04-board-prediction-1              size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   05-demo-environment-code           size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   06-demo-run                        size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   07-board-interpretation-1          size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   08-board-steps                     size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   09-board-android-layers            size=(1920, 1080) band_nonwhite=0 corners_white=True accents=['blue'] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   10-board-feasibility-cadence       size=(1920, 1080) band_nonwhite=0 corners_white=True accents=['blue'] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   11-board-prediction-2              size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   12-demo-severity-run               size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   13-board-interpretation-2          size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   14-board-qelab-prediction-3        size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   15-demo-build                      size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   16-demo-install-run                size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   17-demo-defect-a                   size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   18-demo-defect-b                   size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   19-board-interpretation-3          size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   20-board-misconception             size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   21-board-goal-check                size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   22-board-practice                  size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   23a-board-checklist-1              size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   23b-board-checklist-2              size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ok   24-board-limits                    size=(1920, 1080) band_nonwhite=0 corners_white=True accents=[] dashes=0 userpaths=0 met_on_placeholder=0 hand_words=0
+ALL PASS
+ok   accents 01-board-hook                        ['blue', 'purple']
+ok   accents 02-board-goal                        ['purple']
+ok   accents 03-board-terms                       ['blue']
+ok   accents 04-board-prediction-1                ['blue']
+ok   accents 05-demo-environment-code             ['blue']
+ok   accents 06-demo-run                          ['green']
+ok   accents 07-board-interpretation-1            ['blue', 'purple']
+ok   accents 08-board-steps                       ['orange', 'purple']
+ok   accents 09-board-android-layers              ['blue', 'purple']
+ok   accents 10-board-feasibility-cadence         ['blue', 'purple']
+ok   accents 11-board-prediction-2                ['blue']
+ok   accents 12-demo-severity-run                 ['green']
+ok   accents 13-board-interpretation-2            ['red', 'purple']
+ok   accents 14-board-qelab-prediction-3          ['blue', 'red']
+ok   accents 15-demo-build                        ['green']
+ok   accents 16-demo-install-run                  ['green']
+ok   accents 17-demo-defect-a                     ['green', 'red']
+ok   accents 18-demo-defect-b                     ['green', 'red']
+ok   accents 19-board-interpretation-3            ['green', 'red']
+ok   accents 20-board-misconception               ['red']
+ok   accents 21-board-goal-check                  ['green']
+ok   accents 22-board-practice                    ['blue', 'green']
+ok   accents 23a-board-checklist-1                ['purple']
+ok   accents 23b-board-checklist-2                ['purple']
+ok   accents 24-board-limits                      ['purple']
+ACCENT CHECK ALL PASS

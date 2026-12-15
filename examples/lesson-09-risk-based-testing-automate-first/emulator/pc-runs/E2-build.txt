@@ -1,0 +1,24 @@
+> Task :app:assembleDebug
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeDebugAndroidTestGlobalSynthetics
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleDebugAndroidTest
+
+BUILD SUCCESSFUL in 14s
+60 actionable tasks: 60 executed
+$LASTEXITCODE=0
+...\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk  1708741 bytes  sha256 C31D44B3A83E0CDE16C21375924F73F2D09672620CB8E620E653C64ED1143C6D
+...\app\build\outputs\apk\debug\app-debug.apk  836148 bytes  sha256 AC6C55CC7166F2A27D07C62E736781327A53865E1AE72C9F07F3C3533181B511
+
+Name                       Length
+----                       ------
+app-debug-androidTest.apk 1708741
+app-debug.apk              836148
+
+

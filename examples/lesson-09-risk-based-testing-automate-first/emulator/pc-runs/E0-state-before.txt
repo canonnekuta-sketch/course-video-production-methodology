@@ -1,0 +1,40 @@
+time: 2026-12-13 21:21:10 (Windhoek)
+processes node/appium: []
+port 4723 listeners: 0
+devices: List of devices attached; emulator-5554	device; 
+size: Physical size: 1080x2400
+density: Physical density: 420
+font_scale: 1.0
+user_rotation: 0
+accelerometer_rotation: 0
+fixed-to-user-rotation: default
+default_input_method: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+enabled_input_methods: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService
+ime list -s: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME | com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService
+hidden_api_policy: null
+airplane_mode_on: 0
+deviceidle whitelist appium: []
+adb forward list: []
+appium packages: []
+qelab test packages: [package:org.example.qelab]
+qelab path: /data/app/~~U7JrPZMy_-kTI8SFkQvr3w==/org.example.qelab-4syYAxc520F61pNjCSsLBA==/base.apk
+qelab apk sha256: 4b462dd07c2d986a8fc2c56e5ae21238f8168c1217b79a3b46fbe6957cf0b8d5
+qelab dumpsys:     versionCode=1 minSdk=23 targetSdk=34 |     versionName=1.0 |     lastUpdateTime=2026-12-13 21:11:41 |       firstInstallTime=2026-12-13 21:11:41
+saved pref (run-as): ls: shared_prefs: No such file or directory
+foreground: topResumedActivity=ActivityRecord{9cf0d2a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t34}
+boot_completed: 1
+--- pull original
+pulled sha256: 4B462DD07C2D986A8FC2C56E5AE21238F8168C1217B79A3B46FBE6957CF0B8D5
+--- versions
+py: Python 3.13.14
+java: openjdk version "21.0.11" 2026-04-21 LTS | OpenJDK Runtime Environment Temurin-21.0.11+10 (build 21.0.11+10-LTS) | OpenJDK 64-Bit Server VM Temurin-21.0.11+10 (build 21.0.11+10-LTS, mixed mode, sharing)
+gradle: Gradle 8.9
+git: git version 2.54.0.windows.1
+adb.exe : /data/app/~~U7JrPZMy_-kTI8SFkQvr3w==/org.example.qelab-4syYAxc520F61pNjCSsLBA==/base.apk: 1 file pulled, 0 
+skipped. 25.4 MB/s (821948 bytes in 0.031s)
+At C:\Users\%USERNAME%\AppData\Local\Temp\ps-script-28ec4f96-a7e5-4ef7-a546-02621cb98c79.ps1:655 char:1
++ & $adb pull $p C:\qe-l9\original\qelab-original.apk 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (/data/app/~~U7J...ytes in 0.031s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,66 @@
+{
+  "approved": true,
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "words": 400,
+    "sentences": 25,
+    "median_sentence_words": 16,
+    "short_sentence_ratio": 0.16,
+    "one_sentence_turn_ratio": 0.0,
+    "longest_short_sentence_run": 1,
+    "turns": 7,
+    "per_turn": [
+      {
+        "id": "turn-01",
+        "words": 63,
+        "sentences": 5,
+        "median_sentence_words": 12,
+        "short_sentence_ratio": 0.2
+      },
+      {
+        "id": "turn-02",
+        "words": 70,
+        "sentences": 4,
+        "median_sentence_words": 16.0,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "turn-03",
+        "words": 60,
+        "sentences": 4,
+        "median_sentence_words": 15.0,
+        "short_sentence_ratio": 0.5
+      },
+      {
+        "id": "turn-04",
+        "words": 60,
+        "sentences": 3,
+        "median_sentence_words": 24,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "turn-05",
+        "words": 39,
+        "sentences": 2,
+        "median_sentence_words": 19.5,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "turn-06",
+        "words": 52,
+        "sentences": 3,
+        "median_sentence_words": 20,
+        "short_sentence_ratio": 0.0
+      },
+      {
+        "id": "turn-07",
+        "words": 56,
+        "sentences": 4,
+        "median_sentence_words": 14.5,
+        "short_sentence_ratio": 0.25
+      }
+    ],
+    "rhythm": {}
+  }
+}

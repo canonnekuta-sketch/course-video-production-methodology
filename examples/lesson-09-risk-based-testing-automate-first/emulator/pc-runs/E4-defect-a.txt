@@ -1,0 +1,114 @@
+occurrences replaced: 1
+diff --git a/repo/native/android/app/src/main/java/org/example/qelab/MainActivity.kt b/lab-copies/defect-a/app/src/main/java/org/example/qelab/MainActivity.kt
+index 909005b..8976ef9 100644
+--- a/repo/native/android/app/src/main/java/org/example/qelab/MainActivity.kt
++++ b/lab-copies/defect-a/app/src/main/java/org/example/qelab/MainActivity.kt
+@@ -18,7 +18,7 @@ class MainActivity : Activity() {
+   val u=EditText(this).apply { id=R.id.username; hint="Username"; setSingleLine() }; p.addView(u)
+   val pw=EditText(this).apply { id=R.id.password; hint="Password"; inputType=InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD; setSingleLine() }; p.addView(pw)
+   val s=status(p,"Signed out")
+-  button(p,R.id.sign_in,"Sign in") { if(u.text.toString()=="student" && pw.text.toString()=="demo") showHome() else s.text="Invalid credentials" }
++  button(p,R.id.sign_in,"Sign in") { if(u.text.toString()=="student" && pw.text.toString()=="demo2") showHome() else s.text="Invalid credentials" }
+  }
+  private fun showHome() {
+   generation++; val p=panel(); val s=status(p,"Home")
+
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 6s
+33 actionable tasks: 33 executed
+gradle $LASTEXITCODE=0
+built apk: 836157 bytes sha256 DF09AAAC4138B3357767530CC985DF3A8A1D20CDFFBDD80AE9E949FB82B749E1
+--- adb install -r -t app-debug.apk (defect-a)
+Performing Streamed Install
+Success
+$LASTEXITCODE=0
+installed apk sha256: DF09AAAC4138B3357767530CC985DF3A8A1D20CDFFBDD80AE9E949FB82B749E1
+--- am instrument validLogin
+
+s_glBindAttribLocation: bind attrib 0 name position
+s_glBindAttribLocation: bind attrib 1 name color
+s_glBindAttribLocation: bind attrib 2 name localCoord
+org.example.qelab.LabTest:
+Error in validLogin(org.example.qelab.LabTest):
+androidx.test.espresso.base.AssertionErrorHandler$AssertionFailedWithCauseError: 'an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"' doesn't match the selected view.
+Expected: an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"
+     Got: view.getText() was "Invalid credentials"
+View Details: TextView{id=2130771984, res-name=status, visibility=VISIBLE, width=1032, height=51, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=24.0, y=260.0, text=Invalid credentials, input-type=0, ime-target=false, has-links=false}
+
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1841)
+	at androidx.test.espresso.base.AssertionErrorHandler.handleSafely(AssertionErrorHandler.java:35)
+	at androidx.test.espresso.base.AssertionErrorHandler.handleSafely(AssertionErrorHandler.java:26)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:387)
+	at androidx.test.espresso.ViewInteraction.check(ViewInteraction.java:366)
+	at org.example.qelab.LabTest.validLogin(LabTest.kt:15)
+	... 33 trimmed
+Caused by: junit.framework.AssertionFailedError: 'an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"' doesn't match the selected view.
+Expected: an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"
+     Got: view.getText() was "Invalid credentials"
+View Details: TextView{id=2130771984, res-name=status, visibility=VISIBLE, width=1032, height=51, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=24.0, y=260.0, text=Invalid credentials, input-type=0, ime-target=false, has-links=false}
+
+	at androidx.test.espresso.matcher.ViewMatchers.assertThat(ViewMatchers.java:620)
+	at androidx.test.espresso.assertion.ViewAssertions$MatchesViewAssertion.check(ViewAssertions.java:97)
+	at androidx.test.espresso.ViewInteraction$SingleExecutionViewAssertion.check(ViewInteraction.java:488)
+	at androidx.test.espresso.ViewInteraction$2.call(ViewInteraction.java:346)
+	at androidx.test.espresso.ViewInteraction$2.call(ViewInteraction.java:319)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8177)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+
+Time: 8.363
+There was 1 failure:
+1) validLogin(org.example.qelab.LabTest)
+androidx.test.espresso.base.AssertionErrorHandler$AssertionFailedWithCauseError: 'an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"' doesn't match the selected view.
+Expected: an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"
+     Got: view.getText() was "Invalid credentials"
+View Details: TextView{id=2130771984, res-name=status, visibility=VISIBLE, width=1032, height=51, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=24.0, y=260.0, text=Invalid credentials, input-type=0, ime-target=false, has-links=false}
+
+	at dalvik.system.VMStack.getThreadStackTrace(Native Method)
+	at java.lang.Thread.getStackTrace(Thread.java:1841)
+	at androidx.test.espresso.base.AssertionErrorHandler.handleSafely(AssertionErrorHandler.java:35)
+	at androidx.test.espresso.base.AssertionErrorHandler.handleSafely(AssertionErrorHandler.java:26)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:387)
+	at androidx.test.espresso.ViewInteraction.check(ViewInteraction.java:366)
+	at org.example.qelab.LabTest.validLogin(LabTest.kt:15)
+	... 33 trimmed
+Caused by: junit.framework.AssertionFailedError: 'an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"' doesn't match the selected view.
+Expected: an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Home"
+     Got: view.getText() was "Invalid credentials"
+View Details: TextView{id=2130771984, res-name=status, visibility=VISIBLE, width=1032, height=51, has-focus=false, has-focusable=false, has-window-focus=true, is-clickable=false, is-enabled=true, is-focused=false, is-focusable=false, is-layout-requested=false, is-selected=false, layout-params=android.widget.LinearLayout$LayoutParams@YYYYYY, tag=null, root-is-layout-requested=false, has-input-connection=false, x=24.0, y=260.0, text=Invalid credentials, input-type=0, ime-target=false, has-links=false}
+
+	at androidx.test.espresso.matcher.ViewMatchers.assertThat(ViewMatchers.java:620)
+	at androidx.test.espresso.assertion.ViewAssertions$MatchesViewAssertion.check(ViewAssertions.java:97)
+	at androidx.test.espresso.ViewInteraction$SingleExecutionViewAssertion.check(ViewInteraction.java:488)
+	at androidx.test.espresso.ViewInteraction$2.call(ViewInteraction.java:346)
+	at androidx.test.espresso.ViewInteraction$2.call(ViewInteraction.java:319)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8177)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+$LASTEXITCODE=0
+
+NOTE: the Espresso failure above is printed twice by am instrument (once as 'Error in validLogin', once under 'There was 1 failure'). The adb exit status stays 0 although the test failed: adb shell does not pass the instrumentation result on, so read the text.

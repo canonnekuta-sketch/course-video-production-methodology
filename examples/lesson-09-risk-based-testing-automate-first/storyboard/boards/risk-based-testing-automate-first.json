@@ -1,0 +1,626 @@
+{
+ "slug": "risk-based-testing-automate-first",
+ "title": "Risk-Based Testing: What Should You Automate First?",
+ "lesson": "09",
+ "runtime": "own HTML board renderer (Chrome headless), as videos one to seven",
+ "status": "approved",
+ "render_allowed": true,
+ "approved_by": "Mbaunguraije Tjikuzu",
+ "approval_quote": "Lesson 9 boards approved, run the emulator checks after lesson 8",
+ "world_state": "storyboard/world-state/mobile-qe.json",
+ "contact_sheet": "storyboard/contact-sheet.png",
+ "script": "teaching/SCRIPT-MASTER.txt (v9, filled from the PC runs of 13 Dec 2026, 2,587 spoken words, no placeholders)",
+ "frame_count": 25,
+ "numbers_lock": "Real values only: demo.py three lines (playback 5 x 4 = 20, login 5 x 3 = 15, colour preference 1 x 2 = 2) and exit 0 (3 identical box runs, Python 3.13.5); lab copy five lines (button flicker 2 x 4 = 8, saved data lost 5 x 1 = 5, fourth); exercise 1 (login 25, playback 20, colour 2) and exercise 2 (tie at 15, playback first) from box runs; ratings are invented ordinal judgments; PC Python 3.13.14 (lesson 5 E0, recheck at E1); LabTest has 3 tests; Android guide page updated 8 Oct 2026. No prices, probabilities, defect rates or timings. PC runs: Python 3.13.14; gradle BUILD SUCCESSFUL in 14s, 60 tasks, apk sizes 836148 and 1708741 bytes; validLogin OK (1 test) on the original (9.714 s) and copy B (8.068 s), FAILURES with Tests run: 1, Failures: 1 on copy A (8.363 s); adb exit status 0 on every run. Times are shown on panels only.",
+ "selective_motion": "tokens along drawn links only on 08; all other boards draw on only",
+ "panels": [
+  {
+   "id": "01",
+   "kind": "board",
+   "frame": "frames/01-board-hook.png",
+   "title": "Which behaviour gets a test first?",
+   "claim": "A team can automate only a few behaviours before its next release; the order decides which failures it catches first. Lesson 3 chose devices; this lesson chooses behaviours.",
+   "diagram": {
+    "boxes": [
+     "playback card",
+     "sign-in card",
+     "colour preference card",
+     "lesson 3 link"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue cards; purple claim",
+   "trigger_words": "imaginary media app, devices, behaviours",
+   "forbidden_visible": "any score",
+   "transition_reason": "the goal",
+   "script_paragraphs": "1",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": null,
+   "placeholder": false
+  },
+  {
+   "id": "02",
+   "kind": "board",
+   "frame": "frames/02-board-goal.png",
+   "title": "Goal",
+   "claim": "Three checkable results: say what a risk score is made of, run the Python model, choose and run the first automated check for QE Lab.",
+   "diagram": {
+    "boxes": [
+     "Say",
+     "Run",
+     "Choose"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "purple goal pill and invented-ratings line",
+   "trigger_words": "First, Second, Third",
+   "forbidden_visible": "any output",
+   "transition_reason": "five terms",
+   "script_paragraphs": "2",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": null,
+   "placeholder": false
+  },
+  {
+   "id": "03",
+   "kind": "board",
+   "frame": "frames/03-board-terms.png",
+   "title": "Five terms",
+   "claim": "Risk, impact, likelihood, ordinal score, risk-based testing (ISTQB wording paraphrased).",
+   "diagram": {
+    "boxes": [
+     "five definition rows"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue term names",
+   "trigger_words": "risk, impact, likelihood, ordinal, risk-based testing",
+   "forbidden_visible": "scores",
+   "transition_reason": "prediction 1",
+   "script_paragraphs": "3",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "repo lessons/09/LESSON.md; ISTQB glossary (mirror read, check on glossary.istqb.org before voice)",
+   "placeholder": false
+  },
+  {
+   "id": "04",
+   "kind": "board",
+   "frame": "frames/04-board-prediction-1.png",
+   "title": "Prediction 1: which ranks highest?",
+   "claim": "Three behaviours with impact and likelihood ratings; rule impact x likelihood, largest first; which ranks highest and what is its score?",
+   "diagram": {
+    "boxes": [
+     "rating table",
+     "rule",
+     "prediction box"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue inputs; blue prediction",
+   "trigger_words": "playback, login, colour preference, rule",
+   "forbidden_visible": "scores, answer",
+   "transition_reason": "the run",
+   "script_paragraphs": "4",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "repo lessons/09/demo.py",
+   "placeholder": false
+  },
+  {
+   "id": "05",
+   "kind": "demo",
+   "frame": "frames/05-demo-environment-code.png",
+   "title": "Environment and code walk",
+   "claim": "demo.py read line by line; PC capture, Python 3.13.14.",
+   "diagram": {
+    "boxes": [
+     "editor",
+     "terminal",
+     "read-on notes"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "blue on 'risks'",
+   "trigger_words": "list, tuple, loop, sorted, key, lambda, reverse",
+   "forbidden_visible": "output",
+   "transition_reason": "run it",
+   "script_paragraphs": "5, 6, 7",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E0-state-before.txt, E1-model.txt; feasibility/python-runs/demo.orig.py",
+   "placeholder": false
+  },
+  {
+   "id": "06",
+   "kind": "demo",
+   "frame": "frames/06-demo-run.png",
+   "title": "The run",
+   "claim": "Three lines, exit 0 (3 identical PC runs, equal to the box runs).",
+   "diagram": {
+    "boxes": [
+     "terminal"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "output green after spoken",
+   "trigger_words": "playback 5 x 4 = 20, exit status",
+   "forbidden_visible": "none",
+   "transition_reason": "interpret",
+   "script_paragraphs": "8",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E1-model.txt; feasibility/python-runs/run1.out",
+   "placeholder": false
+  },
+  {
+   "id": "07",
+   "kind": "board",
+   "frame": "frames/07-board-interpretation-1.png",
+   "title": "Playback ranks first with 20",
+   "claim": "Scores 20, 15, 2 come from ratings a person typed; the score is ordinal and orders work; it forecasts nothing.",
+   "diagram": {
+    "boxes": [
+     "three bars",
+     "assumption note"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "bars blue; claim purple",
+   "trigger_words": "ordinal, 20 against 15",
+   "forbidden_visible": "probability claims",
+   "transition_reason": "how real ratings are made",
+   "script_paragraphs": "9",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/python-runs/run1.out",
+   "placeholder": false
+  },
+  {
+   "id": "08",
+   "kind": "board",
+   "frame": "frames/08-board-steps.png",
+   "title": "Risk-based testing in five steps",
+   "claim": "Identify journeys, assess likelihood, assess impact, rank, choose level and cadence; the model covers ranking only; source chapter names critical journeys, platform behaviour, interruptions.",
+   "diagram": {
+    "boxes": [
+     "five-step map",
+     "legend",
+     "source note"
+    ],
+    "arrows": [],
+    "notes": "After draw-on: one rating token travels along the drawn links Identify journeys -> Assess likelihood and Assess impact -> Rank risks -> Choose level and cadence; stop at box edges."
+   },
+   "highlight": "orange on Rank risks; purple claim",
+   "trigger_words": "journey, level, cadence",
+   "forbidden_visible": "real rating data",
+   "transition_reason": "Android layers",
+   "script_paragraphs": "10",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "repo lessons/09/board.dot, LESSON.md (chapter-derived basis)",
+   "placeholder": false
+  },
+  {
+   "id": "09",
+   "kind": "board",
+   "frame": "frames/09-board-android-layers.png",
+   "title": "Choose the lowest layer that gives the right feedback",
+   "claim": "Android guide: small and big tests, lowest layer, sign-in example (unit test vs release candidate test); baselines, not strict.",
+   "diagram": {
+    "boxes": [
+     "pyramid",
+     "two example rows",
+     "source line"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue layers; purple claim",
+   "trigger_words": "small tests, big tests, unit test, release candidate",
+   "forbidden_visible": "pass or fail claims",
+   "transition_reason": "feasibility and cadence",
+   "script_paragraphs": "11",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/sources/SOURCES.md (Android testing strategies, updated 2026-10-08)",
+   "placeholder": false
+  },
+  {
+   "id": "10",
+   "kind": "board",
+   "frame": "frames/10-board-feasibility-cadence.png",
+   "title": "Feasibility and cadence",
+   "claim": "Cost, flakiness and long tests move a test up or down; example triggers per layer; media players and hardware.",
+   "diagram": {
+    "boxes": [
+     "reasons box",
+     "triggers box",
+     "hardware note"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue heads; purple claim",
+   "trigger_words": "flakiness, cadence, commit, merge",
+   "forbidden_visible": "prices, timings",
+   "transition_reason": "prediction 2",
+   "script_paragraphs": "12",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/sources/SOURCES.md",
+   "placeholder": false
+  },
+  {
+   "id": "11",
+   "kind": "board",
+   "frame": "frames/11-board-prediction-2.png",
+   "title": "Prediction 2: the lab copy with two more rows",
+   "claim": "Two added rows: button flicker 2 x 4, saved data lost 5 x 1; where does saved data lost rank?",
+   "diagram": {
+    "boxes": [
+     "change.diff",
+     "two rows",
+     "prediction box"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue inputs and prediction",
+   "trigger_words": "lab copy, five rows",
+   "forbidden_visible": "the rank",
+   "transition_reason": "run the copy",
+   "script_paragraphs": "13",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/python-runs/severity.py",
+   "placeholder": false
+  },
+  {
+   "id": "12",
+   "kind": "demo",
+   "frame": "frames/12-demo-severity-run.png",
+   "title": "The lab copy run",
+   "claim": "Five lines; saved data lost 5 x 1 = 5 is fourth (PC output, equal to the box output).",
+   "diagram": {
+    "boxes": [
+     "terminal"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "output green after spoken",
+   "trigger_words": "saved data lost, 5 x 1 = 5",
+   "forbidden_visible": "none",
+   "transition_reason": "severity rule",
+   "script_paragraphs": "13",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E1b-severity-and-compare.txt; feasibility/python-runs/severity.out",
+   "placeholder": false
+  },
+  {
+   "id": "13",
+   "kind": "board",
+   "frame": "frames/13-board-interpretation-2.png",
+   "title": "Saved data lost ranks fourth",
+   "claim": "Impact 5 still ranks below button flicker; 5 x 1 and 1 x 5 both score 5; a team rule: impact 5 gets a check, not necessarily a UI test.",
+   "diagram": {
+    "boxes": [
+     "ranked list",
+     "same-score note"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "red on saved data lost; purple claim",
+   "trigger_words": "severity, rule, check",
+   "forbidden_visible": "prices",
+   "transition_reason": "QE Lab first check",
+   "script_paragraphs": "14",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/python-runs/severity.out",
+   "placeholder": false
+  },
+  {
+   "id": "14",
+   "kind": "board",
+   "frame": "frames/14-board-qelab-prediction-3.png",
+   "title": "QE Lab: the first check, and prediction 3",
+   "claim": "Login is the model behaviour QE Lab has; validLogin is its first check; copy A rejects the correct password, copy B accepts any; on which copies does validLogin fail?",
+   "diagram": {
+    "boxes": [
+     "journeys",
+     "validLogin steps",
+     "copy A and B",
+     "prediction box"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "red copies; blue prediction",
+   "trigger_words": "validLogin, copy A, copy B",
+   "forbidden_visible": "results",
+   "transition_reason": "build and run",
+   "script_paragraphs": "15",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "repo native/android LabTest.kt, MainActivity.kt",
+   "placeholder": false
+  },
+  {
+   "id": "15",
+   "kind": "demo",
+   "frame": "frames/15-demo-build.png",
+   "title": "Build the two files",
+   "claim": "PC capture: BUILD SUCCESSFUL in 14s, 60 tasks executed, exit 0; app-debug.apk 836148 bytes and app-debug-androidTest.apk 1708741 bytes.",
+   "diagram": {
+    "boxes": [
+     "gradle window",
+     "output folder listing"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "green on BUILD SUCCESSFUL and the file note",
+   "trigger_words": "assembleDebug, APK",
+   "forbidden_visible": "any user path",
+   "transition_reason": "install and run",
+   "script_paragraphs": "16",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E2-build.txt",
+   "placeholder": false
+  },
+  {
+   "id": "16",
+   "kind": "demo",
+   "frame": "frames/16-demo-install-run.png",
+   "title": "Install both, run the one test",
+   "claim": "PC capture: adb devices lists emulator-5554; both installs print Success; validLogin alone prints one dot, Time: 9.714, OK (1 test).",
+   "diagram": {
+    "boxes": [
+     "adb window",
+     "am instrument window"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "green on Success and OK",
+   "trigger_words": "adb install, -r, -t, am instrument, -w, -e class",
+   "forbidden_visible": "any user path",
+   "transition_reason": "defect A",
+   "script_paragraphs": "16",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E3-install-validlogin.txt",
+   "placeholder": false
+  },
+  {
+   "id": "17",
+   "kind": "demo",
+   "frame": "frames/17-demo-defect-a.png",
+   "title": "Copy A: the correct password is rejected",
+   "claim": "PC capture: demo to demo2; validLogin fails, expected Home, got Invalid credentials, FAILURES, Tests run: 1, Failures: 1; adb exit status 0.",
+   "diagram": {
+    "boxes": [
+     "diff window",
+     "result window"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "red on the failure; green on the added line",
+   "trigger_words": "demo2",
+   "forbidden_visible": "any user path",
+   "transition_reason": "defect B",
+   "script_paragraphs": "17",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E4-defect-a.txt",
+   "placeholder": false
+  },
+  {
+   "id": "18",
+   "kind": "demo",
+   "frame": "frames/18-demo-defect-b.png",
+   "title": "Copy B: any password signs in",
+   "claim": "PC capture: password comparison removed; validLogin passes, Time: 8.068, OK (1 test); off-script adb input check: student and wrongpass give Home on copy B, Invalid credentials on the original.",
+   "diagram": {
+    "boxes": [
+     "diff window",
+     "result window",
+     "cross-check window"
+    ],
+    "arrows": [],
+    "notes": "stored output or placeholder; the recording reruns every command and compares (M13)"
+   },
+   "highlight": "red and green diff lines; green OK",
+   "trigger_words": "password comparison removed",
+   "forbidden_visible": "any user path",
+   "transition_reason": "interpret",
+   "script_paragraphs": "17",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E5-defect-b.txt, E5x-wrong-password-copy-b.txt, E6-restore.txt",
+   "placeholder": false
+  },
+  {
+   "id": "19",
+   "kind": "board",
+   "frame": "frames/19-board-interpretation-3.png",
+   "title": "What one passing test proves",
+   "claim": "Original app passes, copy A fails, copy B passes; the test passes only for the behaviour it checks; copy B lets in a wrong password; the adb exit status is 0 even for the failing run.",
+   "diagram": {
+    "boxes": [
+     "three result boxes",
+     "interpretation box",
+     "exit status note"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "green passes, red failure",
+   "trigger_words": "passes only for what it checks",
+   "forbidden_visible": "prices",
+   "transition_reason": "misconception",
+   "script_paragraphs": "18",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs/E3 to E5x",
+   "placeholder": false
+  },
+  {
+   "id": "20",
+   "kind": "board",
+   "frame": "frames/20-board-misconception.png",
+   "title": "Two common beliefs",
+   "claim": "A score is not a probability; not every high-risk behaviour needs a UI test (Android: lowest layer, unit bug fixed in minutes, end-to-end could take days).",
+   "diagram": {
+    "boxes": [
+     "two beliefs",
+     "two corrections"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "red beliefs",
+   "trigger_words": "ordinal, lowest layer",
+   "forbidden_visible": "prices",
+   "transition_reason": "goal check",
+   "script_paragraphs": "19",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "Android testing strategies; LESSON.md misconception",
+   "placeholder": false
+  },
+  {
+   "id": "21",
+   "kind": "board",
+   "frame": "frames/21-board-goal-check.png",
+   "title": "Goal check",
+   "claim": "Parts 1, 2 and 3 shown: the two APKs built; validLogin passed on the original, failed on copy A, passed on copy B.",
+   "diagram": {
+    "boxes": [
+     "three goal rows"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "green shown",
+   "trigger_words": "First, Second, Third",
+   "forbidden_visible": "none",
+   "transition_reason": "practice",
+   "script_paragraphs": "20",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "emulator/pc-runs; feasibility/python-runs",
+   "placeholder": false
+  },
+  {
+   "id": "22",
+   "kind": "board",
+   "frame": "frames/22-board-practice.png",
+   "title": "Practice: change one input, predict, run",
+   "claim": "Login likelihood 5 gives login 25 first; playback likelihood 3 ties at 15 with playback first by list order (verified on the PC and the box).",
+   "diagram": {
+    "boxes": [
+     "exercise 1",
+     "exercise 2",
+     "restore note"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "blue tasks; green verified outputs",
+   "trigger_words": "tie, list order",
+   "forbidden_visible": "none",
+   "transition_reason": "checklist",
+   "script_paragraphs": "21",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": "feasibility/python-runs/ex1_login_likelihood5.out, ex2_playback_likelihood3.out, ex2b_tie_swapped_order.out",
+   "placeholder": false
+  },
+  {
+   "id": "23a",
+   "kind": "board",
+   "frame": "frames/23a-board-checklist-1.png",
+   "title": "Checklist, part 1",
+   "claim": "Steps 1 to 5.",
+   "diagram": {
+    "boxes": [
+     "five steps"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "purple pill",
+   "trigger_words": "First to Fifth",
+   "forbidden_visible": "none",
+   "transition_reason": "part 2",
+   "script_paragraphs": "22",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": null,
+   "placeholder": false
+  },
+  {
+   "id": "23b",
+   "kind": "board",
+   "frame": "frames/23b-board-checklist-2.png",
+   "title": "Checklist, part 2",
+   "claim": "Steps 6 to 9.",
+   "diagram": {
+    "boxes": [
+     "four steps"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "purple pill",
+   "trigger_words": "Sixth to Ninth",
+   "forbidden_visible": "none",
+   "transition_reason": "limits",
+   "script_paragraphs": "22",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": null,
+   "placeholder": false
+  },
+  {
+   "id": "24",
+   "kind": "board",
+   "frame": "frames/24-board-limits.png",
+   "title": "Limits",
+   "claim": "Invented ordinal ratings; arithmetic model; one emulator, one test, two edited copies; playback not tested; Android guide as of 13 Dec 2026.",
+   "diagram": {
+    "boxes": [
+     "four limits"
+    ],
+    "arrows": [],
+    "notes": "draw-on only; whole-word reveals; still while read"
+   },
+   "highlight": "purple pill",
+   "trigger_words": "limits",
+   "forbidden_visible": "none",
+   "transition_reason": "end",
+   "script_paragraphs": "23",
+   "status": "approved",
+   "render_allowed": true,
+   "evidence": null,
+   "placeholder": false
+  }
+ ],
+ "production_approval": "Yes, produce lesson 9 (13 Dec 2026)"
+}

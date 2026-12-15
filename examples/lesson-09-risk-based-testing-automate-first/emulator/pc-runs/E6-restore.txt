@@ -1,0 +1,42 @@
+--- uninstall test and edited packages
+Success
+Success
+--- install original
+Performing Streamed Install
+Success
+--- rotation and display reset (fixed-to-user-rotation default first, then user_rotation 0)
+--- control on the restored original (read only): wrong password
+
+org.example.qelab:id/status|Invalid credentials|24,388,1056,439
+android:id/statusBarBackground||0,0,1080,128
+--- read back
+time: 2026-12-13 21:25:52 (Windhoek)
+processes node/appium: []
+port 4723 listeners: 0
+devices: List of devices attached; emulator-5554	device; 
+size: Physical size: 1080x2400
+density: Physical density: 420
+font_scale: 1.0
+user_rotation: 0
+accelerometer_rotation: 0
+fixed-to-user-rotation: default
+default_input_method: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+enabled_input_methods: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService
+ime list -s: com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME | com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService
+hidden_api_policy: null
+airplane_mode_on: 0
+deviceidle whitelist appium: []
+adb forward list: []
+appium packages: []
+qelab test packages: [package:org.example.qelab]
+qelab path: /data/app/~~YRt5gBKOEKyfdA20KpNJTw==/org.example.qelab-9luZ1GTuDMFc5YeerZBW4A==/base.apk
+qelab apk sha256: 4b462dd07c2d986a8fc2c56e5ae21238f8168c1217b79a3b46fbe6957cf0b8d5
+qelab dumpsys:     versionCode=1 minSdk=23 targetSdk=34 |     versionName=1.0 |     lastUpdateTime=2026-12-13 21:25:31 |       firstInstallTime=2026-12-13 21:25:31
+saved pref (run-as): ls: shared_prefs: No such file or directory
+foreground: topResumedActivity=ActivityRecord{9cf0d2a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t34}
+boot_completed: 1
+pulled-copy sha256: 4B462DD07C2D986A8FC2C56E5AE21238F8168C1217B79A3B46FBE6957CF0B8D5
+adb forward / reverse: [] []
+emulator process: emulator,qemu-system-x86_64-headless
+
+

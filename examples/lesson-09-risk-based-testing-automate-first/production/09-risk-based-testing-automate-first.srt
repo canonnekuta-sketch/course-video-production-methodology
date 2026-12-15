@@ -1,0 +1,1804 @@
+1
+00:00:00,600 --> 00:00:03,320
+A team has little time before its next
+
+2
+00:00:03,360 --> 00:00:06,490
+release and no automated tests.
+
+3
+00:00:06,960 --> 00:00:09,050
+Its app has many behaviours,
+
+4
+00:00:09,200 --> 00:00:11,920
+and the team can automate only a few of
+
+5
+00:00:11,960 --> 00:00:12,590
+them.
+
+6
+00:00:13,140 --> 00:00:17,010
+Lesson 3 chose which devices to test on.
+
+7
+00:00:17,340 --> 00:00:19,940
+The next question is which behaviours to
+
+8
+00:00:19,980 --> 00:00:21,150
+test first.
+
+9
+00:00:21,720 --> 00:00:24,690
+Take three from an imaginary media app:
+
+10
+00:00:24,960 --> 00:00:27,960
+playback, sign-in, and a colour preference
+
+11
+00:00:28,000 --> 00:00:28,480
+setting.
+
+12
+00:00:28,520 --> 00:00:31,440
+The order in which the team writes its
+
+13
+00:00:31,480 --> 00:00:34,560
+tests decides which failures it catches
+
+14
+00:00:34,600 --> 00:00:36,710
+before users meet them.
+
+15
+00:00:37,434 --> 00:00:39,764
+The goal has three parts.
+
+16
+00:00:40,594 --> 00:00:43,394
+First, say what a risk score is made of,
+
+17
+00:00:43,434 --> 00:00:46,724
+and what it can and cannot tell a team.
+
+18
+00:00:47,234 --> 00:00:50,234
+Second, run the course's small Python
+
+19
+00:00:50,274 --> 00:00:53,154
+model, which ranks three behaviours by
+
+20
+00:00:53,194 --> 00:00:55,154
+impact times likelihood,
+
+21
+00:00:55,194 --> 00:00:58,244
+and account for every line it prints.
+
+22
+00:00:59,134 --> 00:01:02,062
+Third, apply the same thinking to the QE
+
+23
+00:01:02,102 --> 00:01:05,964
+Lab app: pick its first automated check,
+
+24
+00:01:06,234 --> 00:01:08,144
+run that check on an emulator,
+
+25
+00:01:08,294 --> 00:01:11,014
+and say what the run proves and what it
+
+26
+00:01:11,054 --> 00:01:12,084
+leaves open.
+
+27
+00:01:12,574 --> 00:01:15,024
+The ratings are invented for teaching.
+
+28
+00:01:15,374 --> 00:01:16,664
+None of them is measured.
+
+29
+00:01:17,499 --> 00:01:19,829
+Five terms come first.
+
+30
+00:01:20,339 --> 00:01:23,229
+A risk is a failure that might happen,
+
+31
+00:01:23,439 --> 00:01:25,679
+such as sign-in rejecting a correct
+
+32
+00:01:25,719 --> 00:01:26,729
+password.
+
+33
+00:01:27,939 --> 00:01:31,009
+Impact is how bad that failure would be,
+
+34
+00:01:31,079 --> 00:01:33,629
+rated here from 1, minor,
+
+35
+00:01:33,919 --> 00:01:35,629
+to 5, severe.
+
+36
+00:01:36,539 --> 00:01:39,889
+Likelihood is how probable the failure is,
+
+37
+00:01:40,039 --> 00:01:43,279
+rated from 1, unlikely, to 5,
+
+38
+00:01:43,319 --> 00:01:47,089
+very likely, on a scale the team chooses.
+
+39
+00:01:47,499 --> 00:01:50,519
+An ordinal score is a rating whose order
+
+40
+00:01:50,559 --> 00:01:54,009
+means something and whose gaps do not.
+
+41
+00:01:54,539 --> 00:01:58,039
+A 4 is higher than a 3, but nobody has
+
+42
+00:01:58,079 --> 00:02:00,679
+measured that it is a third more likely.
+
+43
+00:02:00,719 --> 00:02:04,219
+Risk-based testing is a way of planning
+
+44
+00:02:04,259 --> 00:02:05,269
+tests.
+
+45
+00:02:05,539 --> 00:02:09,719
+In ISTQB terms, it is a test approach in
+
+46
+00:02:09,759 --> 00:02:12,399
+which the selection and priority of test
+
+47
+00:02:12,439 --> 00:02:15,639
+activities follow risk types and risk
+
+48
+00:02:15,679 --> 00:02:16,389
+levels.
+
+49
+00:02:17,391 --> 00:02:18,761
+Now a prediction.
+
+50
+00:02:19,451 --> 00:02:21,661
+The model holds three behaviours.
+
+51
+00:02:22,451 --> 00:02:25,151
+Playback has impact 5 and likelihood
+
+52
+00:02:25,191 --> 00:02:27,011
+4.
+
+53
+00:02:27,051 --> 00:02:31,271
+Login has impact 5 and likelihood 3.
+
+54
+00:02:31,311 --> 00:02:33,751
+Colour preference has impact 1 and
+
+55
+00:02:33,791 --> 00:02:35,711
+likelihood 2.
+
+56
+00:02:35,751 --> 00:02:38,611
+The rule multiplies impact by likelihood,
+
+57
+00:02:38,651 --> 00:02:41,851
+then sorts from the largest product to the
+
+58
+00:02:41,891 --> 00:02:42,641
+smallest.
+
+59
+00:02:43,171 --> 00:02:44,871
+Which behaviour ranks highest,
+
+60
+00:02:44,911 --> 00:02:46,781
+and what is its score?
+
+61
+00:02:49,582 --> 00:02:51,712
+To check, run the model.
+
+62
+00:02:52,242 --> 00:02:55,062
+The model is the file demo.py,
+
+63
+00:02:55,102 --> 00:02:57,922
+in the lesson 9 folder of the course
+
+64
+00:02:57,962 --> 00:02:58,932
+repository.
+
+65
+00:02:59,442 --> 00:03:02,002
+It needs only Python 3.
+
+66
+00:03:02,042 --> 00:03:04,182
+I check the version in a PowerShell
+
+67
+00:03:04,222 --> 00:03:04,762
+terminal.
+
+68
+00:03:04,802 --> 00:03:06,582
+It reports Python
+
+69
+00:03:06,622 --> 00:03:09,855
+3.13.14.
+
+70
+00:03:10,055 --> 00:03:13,205
+Line 1 says that this is a teaching model,
+
+71
+00:03:13,375 --> 00:03:15,655
+not a native mobile test,
+
+72
+00:03:15,695 --> 00:03:18,305
+which would run on a phone or an emulator.
+
+73
+00:03:19,355 --> 00:03:22,515
+Line 2 creates a list, which holds values
+
+74
+00:03:22,555 --> 00:03:23,585
+in order.
+
+75
+00:03:24,095 --> 00:03:26,145
+The list is named risks.
+
+76
+00:03:26,755 --> 00:03:29,955
+Each item is a tuple, a fixed group of
+
+77
+00:03:29,995 --> 00:03:31,525
+values in parentheses.
+
+78
+00:03:32,435 --> 00:03:35,265
+Here a tuple holds a behaviour name,
+
+79
+00:03:35,475 --> 00:03:37,765
+its impact and its likelihood.
+
+80
+00:03:38,349 --> 00:03:40,459
+Line 3 does the ranking.
+
+81
+00:03:40,929 --> 00:03:43,969
+It is a loop, a line that repeats its work
+
+82
+00:03:44,009 --> 00:03:46,779
+for each value it takes from a collection,
+
+83
+00:03:47,009 --> 00:03:49,499
+here each tuple of the list.
+
+84
+00:03:49,989 --> 00:03:53,209
+A function is a named piece of code that
+
+85
+00:03:53,249 --> 00:03:56,079
+takes input and gives back a result.
+
+86
+00:03:56,589 --> 00:03:59,419
+The loop passes the list to sorted,
+
+87
+00:03:59,689 --> 00:04:02,479
+a function that Python already provides,
+
+88
+00:04:02,729 --> 00:04:05,219
+which returns the items in order.
+
+89
+00:04:05,649 --> 00:04:08,679
+The key tells sorted what to compare.
+
+90
+00:04:09,089 --> 00:04:11,869
+Here the key is a small function written
+
+91
+00:04:11,909 --> 00:04:14,219
+on the spot with the word lambda.
+
+92
+00:04:14,629 --> 00:04:17,419
+Its input r is one tuple.
+
+93
+00:04:18,109 --> 00:04:20,709
+Positions in a tuple count from 0,
+
+94
+00:04:20,749 --> 00:04:24,989
+so r[1] is the impact and r[2] is the
+
+95
+00:04:25,029 --> 00:04:28,259
+likelihood, and the key is their product.
+
+96
+00:04:28,669 --> 00:04:31,989
+The setting reverse equals True puts the
+
+97
+00:04:32,029 --> 00:04:33,939
+largest product first.
+
+98
+00:04:34,449 --> 00:04:37,389
+For each tuple, the loop splits its three
+
+99
+00:04:37,429 --> 00:04:39,759
+values into the names name,
+
+100
+00:04:39,969 --> 00:04:43,349
+impact and likelihood, one name for each
+
+101
+00:04:43,389 --> 00:04:44,219
+value.
+
+102
+00:04:44,809 --> 00:04:48,019
+Line 4 prints the name, the impact,
+
+103
+00:04:48,229 --> 00:04:51,609
+an x, the likelihood, an equals sign,
+
+104
+00:04:51,649 --> 00:04:53,039
+and the product.
+
+105
+00:04:53,957 --> 00:04:56,527
+The program prints three lines.
+
+106
+00:04:56,917 --> 00:05:00,717
+The first reads playback 5 x 4 =
+
+107
+00:05:00,757 --> 00:05:02,217
+20.
+
+108
+00:05:02,257 --> 00:05:06,237
+The second reads login 5 x 3 =
+
+109
+00:05:06,277 --> 00:05:07,797
+15.
+
+110
+00:05:07,837 --> 00:05:11,777
+The third reads colour preference 1 x 2
+
+111
+00:05:11,817 --> 00:05:13,477
+= 2.
+
+112
+00:05:13,517 --> 00:05:16,437
+The exit status, the number a program
+
+113
+00:05:16,477 --> 00:05:18,257
+hands back when it ends,
+
+114
+00:05:18,297 --> 00:05:21,517
+is 0, which means that it finished without
+
+115
+00:05:21,557 --> 00:05:22,427
+an error.
+
+116
+00:05:23,215 --> 00:05:25,085
+That answers the prediction.
+
+117
+00:05:25,755 --> 00:05:28,215
+Playback ranks highest, with a score of
+
+118
+00:05:28,255 --> 00:05:28,920
+20.
+
+119
+00:05:28,960 --> 00:05:32,455
+Login follows with 15, and colour
+
+120
+00:05:32,495 --> 00:05:35,515
+preference comes last with 2.
+
+121
+00:05:35,555 --> 00:05:38,975
+A person typed the ratings into line 2.
+
+122
+00:05:39,015 --> 00:05:41,025
+No measurement produced them.
+
+123
+00:05:41,275 --> 00:05:43,615
+The model did the multiplication and the
+
+124
+00:05:43,655 --> 00:05:45,765
+sort, and nothing else.
+
+125
+00:05:46,135 --> 00:05:50,135
+The score is ordinal, so 20 against 15
+
+126
+00:05:50,175 --> 00:05:52,725
+says that playback ranks higher.
+
+127
+00:05:53,135 --> 00:05:55,755
+It does not say that playback fails a
+
+128
+00:05:55,795 --> 00:05:57,305
+third more often.
+
+129
+00:05:57,635 --> 00:05:59,625
+The model orders work.
+
+130
+00:05:59,855 --> 00:06:01,825
+It forecasts nothing.
+
+131
+00:06:02,728 --> 00:06:05,228
+Where do real ratings come from?
+
+132
+00:06:05,268 --> 00:06:09,378
+Risk-based testing follows five steps.
+
+133
+00:06:09,988 --> 00:06:12,478
+First, identify the journeys,
+
+134
+00:06:12,808 --> 00:06:15,578
+the paths a user takes through the app.
+
+135
+00:06:15,928 --> 00:06:18,368
+The course's source chapter names three
+
+136
+00:06:18,408 --> 00:06:21,498
+places where mobile risk shows up:
+
+137
+00:06:22,288 --> 00:06:24,488
+critical journeys, behaviour that differs
+
+138
+00:06:24,528 --> 00:06:27,908
+by platform, and interruptions such as an
+
+139
+00:06:27,948 --> 00:06:29,298
+incoming call.
+
+140
+00:06:29,748 --> 00:06:32,608
+Second, rate the likelihood that each
+
+141
+00:06:32,648 --> 00:06:34,058
+journey fails.
+
+142
+00:06:34,628 --> 00:06:37,958
+Third, rate the impact of each failure.
+
+143
+00:06:38,528 --> 00:06:40,278
+Fourth, rank them.
+
+144
+00:06:40,768 --> 00:06:43,728
+Fifth, choose a test level and a cadence
+
+145
+00:06:43,768 --> 00:06:44,898
+for each one.
+
+146
+00:06:45,248 --> 00:06:48,078
+The model covers the fourth step only.
+
+147
+00:06:48,428 --> 00:06:50,898
+A level is where a test sits,
+
+148
+00:06:50,988 --> 00:06:53,888
+from one function up to the whole app on a
+
+149
+00:06:53,928 --> 00:06:54,618
+device.
+
+150
+00:06:55,008 --> 00:06:58,238
+A cadence is how often the test runs.
+
+151
+00:06:58,708 --> 00:07:01,718
+The ratings here come from judgment.
+
+152
+00:07:02,348 --> 00:07:04,958
+Android's testing strategy guide,
+
+153
+00:07:05,128 --> 00:07:09,528
+last updated on 8 October 2026,
+
+154
+00:07:09,568 --> 00:07:11,718
+explains how to choose a level.
+
+155
+00:07:12,108 --> 00:07:14,638
+It sorts tests by size.
+
+156
+00:07:15,108 --> 00:07:17,868
+Small tests cover a small portion of code
+
+157
+00:07:17,908 --> 00:07:20,158
+and are fast and reliable.
+
+158
+00:07:20,948 --> 00:07:23,588
+Big tests have a broad scope and are
+
+159
+00:07:23,628 --> 00:07:26,248
+harder to maintain, but they find many
+
+160
+00:07:26,288 --> 00:07:28,238
+more issues in one go.
+
+161
+00:07:28,788 --> 00:07:31,168
+The guide says that most apps should have
+
+162
+00:07:31,208 --> 00:07:34,648
+many small tests and relatively few big
+
+163
+00:07:34,688 --> 00:07:37,408
+tests, and that a team should consider the
+
+164
+00:07:37,448 --> 00:07:39,928
+lowest layer of the pyramid that can give
+
+165
+00:07:39,968 --> 00:07:41,798
+the right level of feedback.
+
+166
+00:07:42,128 --> 00:07:44,658
+Its example is a sign-in flow.
+
+167
+00:07:45,008 --> 00:07:47,708
+The code that checks an email address is a
+
+168
+00:07:47,748 --> 00:07:50,948
+unit test, a test of one piece of logic
+
+169
+00:07:50,988 --> 00:07:53,218
+that runs on the developer's computer.
+
+170
+00:07:53,788 --> 00:07:56,908
+A complete sign-in on a device against a
+
+171
+00:07:56,948 --> 00:08:00,188
+staging server is a critical user journey,
+
+172
+00:08:00,228 --> 00:08:02,778
+and sits at the top of the pyramid.
+
+173
+00:08:03,448 --> 00:08:05,968
+The ranking says which behaviours need a
+
+174
+00:08:06,008 --> 00:08:08,728
+check, and the guide's layers say which
+
+175
+00:08:08,768 --> 00:08:10,358
+kind of check fits.
+
+176
+00:08:11,390 --> 00:08:14,010
+The same guide gives reasons to move a
+
+177
+00:08:14,050 --> 00:08:16,280
+test up or down a layer:
+
+178
+00:08:17,310 --> 00:08:19,850
+infrastructure cost, flakiness and long
+
+179
+00:08:19,890 --> 00:08:21,160
+test times.
+
+180
+00:08:21,770 --> 00:08:23,910
+Flakiness means that a test gives
+
+181
+00:08:23,950 --> 00:08:26,600
+different results on the same code.
+
+182
+00:08:27,170 --> 00:08:29,580
+Those reasons are about feasibility,
+
+183
+00:08:30,130 --> 00:08:32,580
+whether a check is worth its cost.
+
+184
+00:08:33,090 --> 00:08:35,770
+A high risk that is cheap to check goes
+
+185
+00:08:35,810 --> 00:08:36,600
+first.
+
+186
+00:08:36,990 --> 00:08:39,550
+A high risk that needs special hardware
+
+187
+00:08:39,590 --> 00:08:41,600
+may need another plan.
+
+188
+00:08:41,910 --> 00:08:44,330
+The guide notes that media players may
+
+189
+00:08:44,370 --> 00:08:47,240
+depend on specific hardware features,
+
+190
+00:08:47,370 --> 00:08:49,940
+which can change the shape of the pyramid.
+
+191
+00:08:50,710 --> 00:08:53,450
+Lesson 7 covered when a real device adds
+
+192
+00:08:53,490 --> 00:08:54,300
+value.
+
+193
+00:08:54,710 --> 00:08:57,800
+The guide also gives each layer a trigger.
+
+194
+00:08:58,170 --> 00:09:01,630
+In its example, unit tests run on every
+
+195
+00:09:01,670 --> 00:09:05,170
+commit, a commit being one saved change to
+
+196
+00:09:05,210 --> 00:09:08,150
+the code, and the broadest device tests
+
+197
+00:09:08,190 --> 00:09:10,800
+run nightly and before a release.
+
+198
+00:09:11,190 --> 00:09:13,380
+It calls these baselines,
+
+199
+00:09:13,510 --> 00:09:14,880
+not strict rules.
+
+200
+00:09:15,853 --> 00:09:18,183
+Now a limit of the multiplication.
+
+201
+00:09:18,873 --> 00:09:22,033
+In a lab copy of demo.py,
+
+202
+00:09:22,073 --> 00:09:23,723
+two rows are added.
+
+203
+00:09:24,493 --> 00:09:27,453
+Button flicker has impact 2 and likelihood
+
+204
+00:09:27,493 --> 00:09:29,093
+4.
+
+205
+00:09:29,133 --> 00:09:32,213
+Saved data lost, a failure that destroys
+
+206
+00:09:32,253 --> 00:09:35,733
+what a user saved, has impact 5 and
+
+207
+00:09:35,773 --> 00:09:37,753
+likelihood 1.
+
+208
+00:09:37,793 --> 00:09:38,943
+Second prediction.
+
+209
+00:09:39,553 --> 00:09:42,053
+Before running it, predict where saved
+
+210
+00:09:42,093 --> 00:09:45,283
+data lost ranks among the five rows.
+
+211
+00:09:48,199 --> 00:09:50,669
+The output has five lines.
+
+212
+00:09:51,119 --> 00:09:54,119
+Playback reads 20 and login reads
+
+213
+00:09:54,159 --> 00:09:55,799
+15.
+
+214
+00:09:55,839 --> 00:10:00,159
+Button flicker reads 2 x 4 = 8.
+
+215
+00:10:00,199 --> 00:10:03,739
+Saved data lost reads 5 x 1 =
+
+216
+00:10:03,779 --> 00:10:08,039
+5, and colour preference reads 1 x 2
+
+217
+00:10:08,079 --> 00:10:09,722
+= 2.
+
+218
+00:10:10,272 --> 00:10:13,162
+Saved data lost ranks fourth.
+
+219
+00:10:13,612 --> 00:10:16,942
+Its impact of 5 is the highest possible,
+
+220
+00:10:17,292 --> 00:10:20,082
+and it still sits below a button flicker,
+
+221
+00:10:20,272 --> 00:10:22,612
+because a likelihood of 1 makes its
+
+222
+00:10:22,652 --> 00:10:24,432
+product 5.
+
+223
+00:10:24,472 --> 00:10:27,292
+A team that automates only the top three
+
+224
+00:10:27,332 --> 00:10:29,832
+rows would leave a severe failure
+
+225
+00:10:29,872 --> 00:10:30,862
+unchecked.
+
+226
+00:10:31,272 --> 00:10:33,802
+The product also hides a difference.
+
+227
+00:10:34,172 --> 00:10:37,352
+A rare, severe failure and a frequent,
+
+228
+00:10:37,392 --> 00:10:40,092
+trivial one both score 5,
+
+229
+00:10:40,132 --> 00:10:44,302
+since 5 times 1 and 1 times 5 are equal.
+
+230
+00:10:44,772 --> 00:10:47,212
+A team can add a rule that the model does
+
+231
+00:10:47,252 --> 00:10:50,992
+not compute: any behaviour with impact 5
+
+232
+00:10:51,032 --> 00:10:53,742
+gets a check, whatever its product.
+
+233
+00:10:54,392 --> 00:10:57,222
+Severity alone can justify a check.
+
+234
+00:10:57,632 --> 00:11:00,172
+The check it asks for need not be an
+
+235
+00:11:00,212 --> 00:11:02,802
+automated user interface test.
+
+236
+00:11:03,072 --> 00:11:06,232
+A unit test of the saving code or a manual
+
+237
+00:11:06,272 --> 00:11:08,862
+test before each release could do.
+
+238
+00:11:09,580 --> 00:11:12,410
+Now the same thinking on a real app.
+
+239
+00:11:13,120 --> 00:11:15,500
+Suppose the team may automate one journey
+
+240
+00:11:15,540 --> 00:11:16,240
+this week.
+
+241
+00:11:16,280 --> 00:11:20,640
+QE Lab has a sign-in, an offline load and
+
+242
+00:11:20,680 --> 00:11:23,630
+a save, and it plays no media,
+
+243
+00:11:23,760 --> 00:11:26,710
+so playback has no counterpart there.
+
+244
+00:11:27,120 --> 00:11:28,790
+Of the model's behaviours,
+
+245
+00:11:29,240 --> 00:11:31,850
+login is the one QE Lab has,
+
+246
+00:11:31,940 --> 00:11:34,230
+and it outranks colour preference,
+
+247
+00:11:34,400 --> 00:11:36,880
+so sign-in is the first journey to
+
+248
+00:11:36,920 --> 00:11:37,300
+protect.
+
+249
+00:11:37,340 --> 00:11:41,260
+Its automated check is the Espresso test
+
+250
+00:11:41,300 --> 00:11:44,360
+validLogin, from lesson 6.
+
+251
+00:11:44,400 --> 00:11:47,040
+It types the user name student and the
+
+252
+00:11:47,080 --> 00:11:50,160
+password demo, presses Sign in,
+
+253
+00:11:50,200 --> 00:11:52,870
+and expects the status Home.
+
+254
+00:11:53,360 --> 00:11:55,510
+That test passes today.
+
+255
+00:11:56,080 --> 00:11:58,570
+The question is what it would catch.
+
+256
+00:11:59,140 --> 00:12:02,570
+Two copies of the app each get one defect,
+
+257
+00:12:02,640 --> 00:12:03,880
+edited by hand.
+
+258
+00:12:03,920 --> 00:12:07,820
+In copy A, the app rejects the correct
+
+259
+00:12:07,860 --> 00:12:08,830
+password.
+
+260
+00:12:09,280 --> 00:12:13,290
+In copy B, the app accepts any password.
+
+261
+00:12:14,240 --> 00:12:16,940
+Third prediction: on which copies does
+
+262
+00:12:16,980 --> 00:12:18,670
+validLogin fail?
+
+263
+00:12:19,360 --> 00:12:23,350
+Copy A, copy B, both or neither?
+
+264
+00:12:26,220 --> 00:12:28,720
+The work happens in a clean folder,
+
+265
+00:12:28,760 --> 00:12:33,900
+C:\qe-l9,
+
+266
+00:12:33,940 --> 00:12:35,800
+which holds a copy of the course
+
+267
+00:12:35,840 --> 00:12:36,870
+repository.
+
+268
+00:12:37,860 --> 00:12:40,010
+Gradle, the Android build tool,
+
+269
+00:12:40,120 --> 00:12:42,030
+runs named tasks.
+
+270
+00:12:42,580 --> 00:12:45,770
+The first task builds the app APK,
+
+271
+00:12:45,900 --> 00:12:48,390
+the package file that Android installs.
+
+272
+00:12:49,020 --> 00:12:52,100
+The second builds the test APK.
+
+273
+00:12:52,140 --> 00:12:54,700
+Gradle ends with BUILD SUCCESSFUL,
+
+274
+00:12:54,740 --> 00:12:58,040
+and the exit status is 0.
+
+275
+00:12:58,080 --> 00:12:59,520
+It leaves two files,
+
+276
+00:12:59,560 --> 00:13:03,240
+app-debug.apk and
+
+277
+00:13:03,280 --> 00:13:08,480
+app-debug-androidTest.apk.
+
+278
+00:13:08,520 --> 00:13:11,390
+adb, the Android Debug Bridge,
+
+279
+00:13:11,580 --> 00:13:14,080
+is the command-line tool that talks to the
+
+280
+00:13:14,120 --> 00:13:14,830
+emulator.
+
+281
+00:13:14,960 --> 00:13:17,060
+It lists one device,
+
+282
+00:13:17,100 --> 00:13:21,120
+emulator-5554, which is the
+
+283
+00:13:21,160 --> 00:13:25,030
+qe_api34 emulator.
+
+284
+00:13:25,680 --> 00:13:29,000
+The flag -r replaces a copy that is
+
+285
+00:13:29,040 --> 00:13:32,820
+already installed, and -t allows a test
+
+286
+00:13:32,860 --> 00:13:34,190
+app to install.
+
+287
+00:13:35,020 --> 00:13:38,570
+adb shell runs one command on the device.
+
+288
+00:13:39,060 --> 00:13:42,540
+There, am instrument runs instrumented
+
+289
+00:13:42,580 --> 00:13:45,820
+tests, tests that run inside the app,
+
+290
+00:13:45,860 --> 00:13:47,550
+as lesson 6 showed.
+
+291
+00:13:47,760 --> 00:13:51,090
+The flag -w waits for the results.
+
+292
+00:13:51,600 --> 00:13:55,220
+Each flag -e passes one setting to the
+
+293
+00:13:55,260 --> 00:13:57,580
+test runner, the program on the device
+
+294
+00:13:57,620 --> 00:13:59,150
+that runs the tests.
+
+295
+00:13:59,640 --> 00:14:02,410
+The setting class names a test class,
+
+296
+00:14:02,500 --> 00:14:05,240
+and a hash sign and a method name narrow
+
+297
+00:14:05,280 --> 00:14:06,850
+it to one test.
+
+298
+00:14:07,360 --> 00:14:10,020
+The last part is the test app's package
+
+299
+00:14:10,060 --> 00:14:12,710
+name, a slash, and the runner.
+
+300
+00:14:13,220 --> 00:14:15,390
+Both installs print Success.
+
+301
+00:14:15,920 --> 00:14:17,940
+The test run prints one dot,
+
+302
+00:14:17,980 --> 00:14:21,900
+then OK, 1 test, so validLogin
+
+303
+00:14:21,940 --> 00:14:24,170
+passes on the original code.
+
+304
+00:14:24,972 --> 00:14:28,392
+Each defect is one line edited in a copy
+
+305
+00:14:28,432 --> 00:14:29,902
+of the app's source.
+
+306
+00:14:30,492 --> 00:14:33,592
+In copy A, the password that the sign-in
+
+307
+00:14:33,632 --> 00:14:37,852
+check expects changes from demo to demo2,
+
+308
+00:14:37,892 --> 00:14:41,062
+so the correct password no longer matches.
+
+309
+00:14:41,632 --> 00:14:43,282
+The commands are the same:
+
+310
+00:14:43,632 --> 00:14:46,072
+build the app, install it over the old
+
+311
+00:14:46,112 --> 00:14:48,402
+one, and run the one test.
+
+312
+00:14:48,892 --> 00:14:51,192
+The build and the install succeed.
+
+313
+00:14:51,232 --> 00:14:55,032
+The test run prints Error in validLogin
+
+314
+00:14:55,072 --> 00:14:58,692
+and Espresso's message: the status text
+
+315
+00:14:58,732 --> 00:15:00,352
+was expected to be Home,
+
+316
+00:15:00,392 --> 00:15:03,182
+and it was Invalid credentials.
+
+317
+00:15:03,852 --> 00:15:05,962
+The run ends with FAILURES,
+
+318
+00:15:06,352 --> 00:15:10,212
+Tests run: 1, Failures: 1.
+
+319
+00:15:10,252 --> 00:15:13,612
+In copy B, the password comparison is
+
+320
+00:15:13,652 --> 00:15:17,432
+removed, so any password signs in as long
+
+321
+00:15:17,472 --> 00:15:19,482
+as the user name is student.
+
+322
+00:15:19,992 --> 00:15:22,522
+The same three commands run again.
+
+323
+00:15:23,032 --> 00:15:25,422
+The build and the install succeed.
+
+324
+00:15:25,932 --> 00:15:27,992
+The test run prints one dot,
+
+325
+00:15:28,032 --> 00:15:30,802
+then OK, 1 test.
+
+326
+00:15:31,717 --> 00:15:34,657
+The answer to the third prediction is copy
+
+327
+00:15:34,697 --> 00:15:36,167
+A only.
+
+328
+00:15:36,637 --> 00:15:39,217
+The test fails when sign-in stops
+
+329
+00:15:39,257 --> 00:15:41,507
+accepting the right password,
+
+330
+00:15:41,677 --> 00:15:44,587
+the journey that the ranking put first.
+
+331
+00:15:45,057 --> 00:15:48,477
+It passes on copy B because it only ever
+
+332
+00:15:48,517 --> 00:15:50,257
+types the right password.
+
+333
+00:15:50,297 --> 00:15:54,567
+adb can also type into the emulator.
+
+334
+00:15:55,137 --> 00:15:58,737
+On copy B, the user name student and the
+
+335
+00:15:58,777 --> 00:16:02,157
+password wrongpass give the status Home,
+
+336
+00:16:02,197 --> 00:16:05,277
+and the original app answers Invalid
+
+337
+00:16:05,317 --> 00:16:06,507
+credentials.
+
+338
+00:16:06,937 --> 00:16:09,957
+Letting in a wrong password has impact 5,
+
+339
+00:16:09,997 --> 00:16:12,707
+and no check covers it yet.
+
+340
+00:16:13,177 --> 00:16:15,717
+The next test that the ranking asks for
+
+341
+00:16:15,757 --> 00:16:19,397
+types a wrong password and expects Invalid
+
+342
+00:16:19,437 --> 00:16:20,197
+credentials.
+
+343
+00:16:20,237 --> 00:16:24,457
+The adb exit status was 0 on
+
+344
+00:16:24,497 --> 00:16:27,327
+every run, even the failing one,
+
+345
+00:16:27,417 --> 00:16:29,307
+so read the printed result.
+
+346
+00:16:29,777 --> 00:16:32,557
+A passing test proves only the behaviour
+
+347
+00:16:32,597 --> 00:16:34,107
+it asks about.
+
+348
+00:16:35,010 --> 00:16:37,960
+Two beliefs about risk scores are common.
+
+349
+00:16:38,450 --> 00:16:40,450
+The first is that a score is a
+
+350
+00:16:40,490 --> 00:16:44,050
+probability, so a score of 20 means that
+
+351
+00:16:44,090 --> 00:16:45,660
+failure is likely.
+
+352
+00:16:46,190 --> 00:16:48,940
+The model produces no probability.
+
+353
+00:16:49,450 --> 00:16:51,430
+The ratings are ordinal judgments,
+
+354
+00:16:51,470 --> 00:16:54,480
+and the product only orders them.
+
+355
+00:16:54,990 --> 00:16:58,010
+The second belief is that every high-risk
+
+356
+00:16:58,050 --> 00:17:01,380
+behaviour needs a user interface test.
+
+357
+00:17:02,010 --> 00:17:04,350
+Android's guide says to use the lowest
+
+358
+00:17:04,390 --> 00:17:06,840
+layer that gives the right feedback.
+
+359
+00:17:07,110 --> 00:17:09,890
+It says that a bug caught by a unit test
+
+360
+00:17:09,930 --> 00:17:12,310
+is typically fixed in minutes,
+
+361
+00:17:12,350 --> 00:17:15,410
+and that an end-to-end test could take
+
+362
+00:17:15,450 --> 00:17:18,060
+days to discover the same bug.
+
+363
+00:17:18,570 --> 00:17:21,410
+So, should every high-risk behaviour be
+
+364
+00:17:21,450 --> 00:17:24,460
+tested through user interface automation,
+
+365
+00:17:24,530 --> 00:17:25,940
+UI for short?
+
+366
+00:17:26,350 --> 00:17:27,060
+No.
+
+367
+00:17:27,470 --> 00:17:29,870
+A form check can sit in a unit test,
+
+368
+00:17:29,910 --> 00:17:33,090
+and a critical journey needs a test on a
+
+369
+00:17:33,130 --> 00:17:33,800
+device.
+
+370
+00:17:34,430 --> 00:17:37,510
+A rare, severe failure may need a check
+
+371
+00:17:37,550 --> 00:17:40,320
+that is not a UI test at all.
+
+372
+00:17:41,021 --> 00:17:42,211
+Back to the goal.
+
+373
+00:17:42,921 --> 00:17:46,141
+First, in this model a risk score is an
+
+374
+00:17:46,181 --> 00:17:49,571
+impact rating times a likelihood rating,
+
+375
+00:17:49,761 --> 00:17:51,861
+both chosen by judgment,
+
+376
+00:17:51,901 --> 00:17:54,081
+and it orders work without measuring
+
+377
+00:17:54,121 --> 00:17:55,031
+anything.
+
+378
+00:17:55,641 --> 00:17:58,795
+Second, the model printed playback 20,
+
+379
+00:17:58,835 --> 00:18:02,981
+login 15 and colour preference 2,
+
+380
+00:18:03,021 --> 00:18:06,421
+with exit status 0, so playback ranked
+
+381
+00:18:06,461 --> 00:18:09,151
+highest, which answers the prediction.
+
+382
+00:18:09,521 --> 00:18:12,221
+The lab copy ranked saved data lost
+
+383
+00:18:12,261 --> 00:18:15,021
+fourth, with a score of 5,
+
+384
+00:18:15,061 --> 00:18:17,281
+below button flicker at 8,
+
+385
+00:18:17,321 --> 00:18:19,381
+which is why a team can add a severity
+
+386
+00:18:19,421 --> 00:18:20,371
+rule.
+
+387
+00:18:20,821 --> 00:18:23,781
+Third, the two APK files built,
+
+388
+00:18:23,821 --> 00:18:27,471
+and validLogin ran alone as one test.
+
+389
+00:18:27,781 --> 00:18:29,911
+It passed on the original app,
+
+390
+00:18:30,041 --> 00:18:33,711
+failed on copy A, and passed on copy B,
+
+391
+00:18:33,801 --> 00:18:36,131
+which still let in a wrong password.
+
+392
+00:18:36,561 --> 00:18:39,061
+That shows what the first automated check
+
+393
+00:18:39,101 --> 00:18:41,551
+guards and what it leaves open.
+
+394
+00:18:41,901 --> 00:18:45,511
+It does not show how risky QE Lab is.
+
+395
+00:18:46,346 --> 00:18:48,236
+Two exercises follow.
+
+396
+00:18:49,206 --> 00:18:52,566
+First, in a copy of demo.py,
+
+397
+00:18:52,606 --> 00:18:56,566
+change the login likelihood from 3 to 5.
+
+398
+00:18:56,606 --> 00:18:59,416
+Predict the order, then run it.
+
+399
+00:18:59,626 --> 00:19:04,046
+It prints login 5 x 5 = 25,
+
+400
+00:19:04,086 --> 00:19:08,066
+then playback 5 x 4 = 20,
+
+401
+00:19:08,106 --> 00:19:11,406
+then colour preference 1 x 2 =
+
+402
+00:19:11,446 --> 00:19:12,926
+2.
+
+403
+00:19:12,966 --> 00:19:14,466
+Login now ranks first.
+
+404
+00:19:14,506 --> 00:19:18,306
+Second, set login back to 3,
+
+405
+00:19:18,346 --> 00:19:21,366
+then change the playback likelihood from 4
+
+406
+00:19:21,406 --> 00:19:22,626
+to 3.
+
+407
+00:19:22,666 --> 00:19:24,396
+Predict, then run.
+
+408
+00:19:24,986 --> 00:19:28,006
+Playback and login both score 15,
+
+409
+00:19:28,046 --> 00:19:29,746
+and playback prints first,
+
+410
+00:19:29,786 --> 00:19:32,746
+because Python keeps tied items in the
+
+411
+00:19:32,786 --> 00:19:34,496
+order they had in the list.
+
+412
+00:19:34,806 --> 00:19:37,656
+The model cannot break a tie by risk.
+
+413
+00:19:37,866 --> 00:19:38,806
+A person must.
+
+414
+00:19:38,846 --> 00:19:42,056
+Then restore the original value,
+
+415
+00:19:42,326 --> 00:19:44,866
+rerun, and expect the first output
+
+416
+00:19:44,906 --> 00:19:45,876
+exactly.
+
+417
+00:19:46,819 --> 00:19:49,029
+The steps in order are these.
+
+418
+00:19:49,699 --> 00:19:52,169
+First, check the Python version.
+
+419
+00:19:52,699 --> 00:19:55,939
+Second, open a clean folder that holds the
+
+420
+00:19:55,979 --> 00:19:57,189
+lesson files.
+
+421
+00:19:57,719 --> 00:20:00,899
+Third, read the inputs and the rule in
+
+422
+00:20:00,939 --> 00:20:03,079
+demo.py.
+
+423
+00:20:03,119 --> 00:20:05,629
+Fourth, write down a prediction.
+
+424
+00:20:06,479 --> 00:20:09,979
+Fifth, run py -3 demo.py,
+
+425
+00:20:10,019 --> 00:20:13,379
+and record the output and the exit status.
+
+426
+00:20:13,419 --> 00:20:17,499
+Sixth, explain every line from the code.
+
+427
+00:20:17,539 --> 00:20:20,999
+Seventh, compare the result with the goal
+
+428
+00:20:21,039 --> 00:20:22,019
+and the prediction.
+
+429
+00:20:22,059 --> 00:20:25,759
+Eighth, choose a level and a cadence for
+
+430
+00:20:25,799 --> 00:20:29,159
+each behaviour, and give every impact 5
+
+431
+00:20:29,199 --> 00:20:31,949
+behaviour a check whatever its product.
+
+432
+00:20:32,459 --> 00:20:35,499
+For the QE Lab check, run the one test
+
+433
+00:20:35,539 --> 00:20:38,719
+with am instrument and ask what defect it
+
+434
+00:20:38,759 --> 00:20:39,609
+would miss.
+
+435
+00:20:40,239 --> 00:20:42,089
+Ninth, state the limits.
+
+436
+00:20:43,077 --> 00:20:44,977
+These results have limits.
+
+437
+00:20:45,427 --> 00:20:47,647
+The ratings are invented ordinal
+
+438
+00:20:47,687 --> 00:20:50,497
+judgments, not measured probabilities,
+
+439
+00:20:50,707 --> 00:20:53,157
+and the product only orders them.
+
+440
+00:20:53,627 --> 00:20:56,647
+The Python model is arithmetic and runs no
+
+441
+00:20:56,687 --> 00:20:57,497
+test.
+
+442
+00:20:57,967 --> 00:21:00,967
+The QE Lab runs used one emulator,
+
+443
+00:21:01,007 --> 00:21:05,147
+qe_api34, one
+
+444
+00:21:05,187 --> 00:21:07,807
+test and two hand-edited copies.
+
+445
+00:21:07,847 --> 00:21:11,277
+They show what that one test catches,
+
+446
+00:21:11,447 --> 00:21:14,117
+not how risky QE Lab is.
+
+447
+00:21:14,507 --> 00:21:16,957
+Playback, the top row of the model,
+
+448
+00:21:17,007 --> 00:21:20,167
+has no counterpart in QE Lab and was not
+
+449
+00:21:20,207 --> 00:21:21,037
+tested.
+
+450
+00:21:21,567 --> 00:21:24,307
+Android's guide is a baseline in its own
+
+451
+00:21:24,347 --> 00:21:28,777
+words, read on 13 December 2026.
+

@@ -1,0 +1,102 @@
+{
+ "series": "Mobile Quality Engineering Masterclass",
+ "lesson": "09",
+ "version": "0.1",
+ "inherits": "../../07-cloud-device-farms-explained/storyboard/world-state/mobile-qe.json",
+ "inherit_rule": "Canvas, brand, colours, voice and delivery are copied unchanged from lesson 07 (same values as videos one to seven). Lesson 09 adds only the locks below. The emulator name qe_api34, the lab app names and the LabTest test names carry over.",
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "background": "#FFFFFF",
+  "bottom_clear_px": 200,
+  "margin_x_px": 210
+ },
+ "brand": {
+  "ink": "#161616",
+  "type": [
+   "IBM Plex Sans",
+   "IBM Plex Mono"
+  ],
+  "note": "Owner playbook palette, not Ink Stock or Vivid Paper"
+ },
+ "colours": {
+  "blue": {
+   "hex": "#1D4ED8",
+   "meaning": "input, set by the tester, definition"
+  },
+  "green": {
+   "hex": "#047857",
+   "meaning": "success, one record, verified"
+  },
+  "red": {
+   "hex": "#B91C1C",
+   "meaning": "failed, lost message, duplicate"
+  },
+  "orange": {
+   "hex": "#B45309",
+   "meaning": "runs, caution, TO RUN (emulator check not yet run)"
+  },
+  "purple": {
+   "hex": "#6D28D9",
+   "meaning": "key claim, recap"
+  },
+  "max_accents_per_state": 2
+ },
+ "locks": {
+  "labels": [
+   "risk",
+   "impact",
+   "likelihood",
+   "ordinal score",
+   "risk-based testing",
+   "journey",
+   "level",
+   "cadence",
+   "Identify journeys",
+   "Assess likelihood",
+   "Assess impact",
+   "Rank risks",
+   "Choose test level and cadence",
+   "unit test",
+   "release candidate test",
+   "flakiness",
+   "QE Lab",
+   "qe_api34",
+   "LabTest",
+   "validLogin",
+   "offlineFixture",
+   "savedState",
+   "copy A",
+   "copy B"
+  ],
+  "naming_rule": "The repo title is kept: Risk-Based Testing: What Should You Automate First? The repo board nodes keep their repo labels (Identify journeys, Assess likelihood, Assess impact, Rank risks, Choose test level and cadence). Ratings are invented ordinal judgments, never probabilities. Copy A and copy B are lab copies, never in the repo. QE Lab is written QE Lab and spoken Q E Lab.",
+  "model": "\"\"\"Bounded teaching model, not a native mobile test.\"\"\"\nrisks=[(\"playback\",5,4),(\"login\",5,3),(\"colour preference\",1,2)]\nfor name,impact,likelihood in sorted(risks,key=lambda r:r[1]*r[2],reverse=True):\n    print(name,impact,\"x\",likelihood,\"=\",impact*likelihood)\n",
+  "numbers": "Real values only: demo.py three lines and exit 0; lab copy five lines; exercise outputs; PC Python 3.13.14 (lesson 5 E0, recheck at E1); LabTest has 3 tests; Android guide page updated 8 Oct 2026. Ratings are invented ordinal judgments, not probabilities. No prices, defect rates, timings or farm results."
+ },
+ "selective_motion": "tokens along drawn links only on 08 (lesson 09); all other boards draw on only",
+ "voice": {
+  "provider": "Fish Audio",
+  "model": "s3-pro",
+  "reference_id": "0efe38923c0b445ab09382e851ae1e30",
+  "speed": 0.9,
+  "tags": [
+   "[calm]",
+   "[thoughtful]"
+  ]
+ },
+ "delivery": {
+  "video": "H.264 yuv420p 1920x1080 30 fps",
+  "audio": "AAC, -16 LUFS integrated, true peak at or below -1 dBTP",
+  "faststart": true,
+  "captions": "sidecar SRT and VTT, word-aligned (faster-whisper small.en)"
+ },
+ "lessons": [
+  {
+   "lesson": "09",
+   "title": "Risk-Based Testing: What Should You Automate First?",
+   "board": "storyboard/boards/risk-based-testing-automate-first.json",
+   "status": "waiting"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0",
+  "minimum_gap_seconds": 0.4,
+  "hold_padding_seconds": 0.6,
+  "auto_extend_holds": true,
+  "silence_bridges": [
+    {
+      "start": 143,
+      "end": 173,
+      "purpose": "Allow Spring Boot to start while preserving the structural-proof versus behavioral-proof question",
+      "before_turn_id": "turn-04",
+      "after_turn_id": "turn-05"
+    }
+  ],
+  "teacher_turns": [
+    {
+      "id": "turn-01",
+      "beat_ids": ["current-contract", "scaling-problem"],
+      "anchor": {"media_id": "take", "start": 0, "end": 33},
+      "text": "Before we change anything, look at what slash products does today. It returns a plain JSON array containing every product in the catalog. With three rows, that looks perfectly reasonable. The hidden problem is find all: as the catalog grows, the endpoint keeps loading and sending the entire table. We need the list contract to stay useful when three products become three thousand.",
+      "voice_direction": "Conversational opening; let the scaling consequence land without sounding promotional.",
+      "screen_actions": []
+    },
+    {
+      "id": "turn-02",
+      "beat_ids": ["pageable-input", "page-output"],
+      "anchor": {"media_id": "take", "start": 33, "end": 70},
+      "text": "The endpoint already protects the entity on the way out by mapping each product to ProductResponse. What it does not control is how many rows the repository returns. Spring Data gives us Pageable for the incoming page request and Page for the outgoing result. The client can ask for a page number and size, while the response carries both the selected content and the metadata describing the complete result set.",
+      "voice_direction": "Explain the two Spring Data types as complementary parts of one contract.",
+      "screen_actions": []
+    },
+    {
+      "id": "turn-03",
+      "beat_ids": ["repository-page", "response-map"],
+      "anchor": {"media_id": "take", "start": 70, "end": 118},
+      "text": "The code change has three connected parts. The controller accepts Pageable, the repository receives that paging instruction through find all, and map converts each entity without losing the page metadata. That last detail matters. If we collected the products into an ordinary list, we would throw away the total count, page number, and the information the client needs for navigation.",
+      "voice_direction": "Use the completed method as a stable visual; emphasize the relationship among the three changes.",
+      "screen_actions": []
+    },
+    {
+      "id": "turn-04",
+      "beat_ids": ["compile-proof", "runtime-proof-limit"],
+      "anchor": {"media_id": "take", "start": 118, "end": 143},
+      "text": "Before we test the endpoint, we need one structural checkpoint. A successful compile tells us that the new method signature is valid Java and that the Spring Data types are available to this project. It still cannot tell us whether the endpoint returns the right slice, so I will start the application and we will verify that behavior over HTTP.",
+      "voice_direction": "Calm explanation leading into deliberate startup silence.",
+      "screen_actions": [{"type": "highlight", "target": "BUILD SUCCESS", "at": "anchor_end"}]
+    },
+    {
+      "id": "turn-05",
+      "beat_ids": ["predict-page-zero"],
+      "anchor": {"media_id": "take", "start": 173, "end": 199},
+      "text": "Now that the application is running, we can test the behavior the compiler could not prove. For page zero with a size of two, we expect two products in content, while the total number of products should remain three.",
+      "voice_direction": "Resume the thought from before the startup wait; make the prediction explicit.",
+      "screen_actions": []
+    },
+    {
+      "id": "turn-06",
+      "beat_ids": ["confirm-page-zero", "predict-page-one"],
+      "anchor": {"media_id": "take", "start": 199, "end": 218},
+      "text": "That is exactly what the first response gives us: two items in content, page number zero, and three total elements. Now we request page one with the same size. The content should change to the remaining product, but the total must stay three because we are slicing the catalog, not changing it.",
+      "voice_direction": "Interpret only the decisive fields, then flow directly into the second prediction.",
+      "screen_actions": [{"type": "highlight", "target": "content, number, and totalElements", "at": "anchor_start"}]
+    },
+    {
+      "id": "turn-07",
+      "beat_ids": ["confirm-page-one", "design-rule"],
+      "anchor": {"media_id": "take", "start": 218, "end": 230.88},
+      "text": "The second response closes the loop. Content now contains one product and the page number is one, but total elements is still three. That is the durable contract: each request receives a bounded slice, while the page metadata continues to describe the full catalog. Our list endpoint can now grow without returning every row at once.",
+      "voice_direction": "Reflective close; complete the evidence before stating the design rule.",
+      "screen_actions": [{"type": "hold_frame", "target": "second page JSON", "at": "anchor_end"}]
+    }
+  ]
+}

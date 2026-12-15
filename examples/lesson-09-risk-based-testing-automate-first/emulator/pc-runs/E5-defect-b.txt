@@ -1,0 +1,36 @@
+occurrences removed: 1
+diff --git a/repo/native/android/app/src/main/java/org/example/qelab/MainActivity.kt b/lab-copies/defect-b/app/src/main/java/org/example/qelab/MainActivity.kt
+index 909005b..ca6a5e4 100644
+--- a/repo/native/android/app/src/main/java/org/example/qelab/MainActivity.kt
++++ b/lab-copies/defect-b/app/src/main/java/org/example/qelab/MainActivity.kt
+@@ -18,7 +18,7 @@ class MainActivity : Activity() {
+   val u=EditText(this).apply { id=R.id.username; hint="Username"; setSingleLine() }; p.addView(u)
+   val pw=EditText(this).apply { id=R.id.password; hint="Password"; inputType=InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD; setSingleLine() }; p.addView(pw)
+   val s=status(p,"Signed out")
+-  button(p,R.id.sign_in,"Sign in") { if(u.text.toString()=="student" && pw.text.toString()=="demo") showHome() else s.text="Invalid credentials" }
++  button(p,R.id.sign_in,"Sign in") { if(u.text.toString()=="student") showHome() else s.text="Invalid credentials" }
+  }
+  private fun showHome() {
+   generation++; val p=panel(); val s=status(p,"Home")
+
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 6s
+33 actionable tasks: 33 executed
+gradle $LASTEXITCODE=0
+built apk: 836080 bytes sha256 3B956BDCB298FEE01569497C53298A0668349B2F1C6DCE3822ECEAB68D75EA20
+--- adb install -r -t app-debug.apk (defect-b)
+Performing Streamed Install
+Success
+$LASTEXITCODE=0
+installed apk sha256: 3B956BDCB298FEE01569497C53298A0668349B2F1C6DCE3822ECEAB68D75EA20
+--- am instrument validLogin
+
+org.example.qelab.LabTest:.
+
+Time: 8.068
+
+OK (1 test)
+
+
+$LASTEXITCODE=0

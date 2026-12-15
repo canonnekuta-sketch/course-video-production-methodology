@@ -1,0 +1,83 @@
+py -3 --version: Python 3.13.14
+--- run 1
+playback 5 x 4 = 20
+login 5 x 3 = 15
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- run 2
+playback 5 x 4 = 20
+login 5 x 3 = 15
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- run 3
+playback 5 x 4 = 20
+login 5 x 3 = 15
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+hashes equal: False
+--- severity lab copy
+diff --git a/demo.py "b/lab-copies\\severity\\demo.py"
+index ee7ef1a..8a60082 100644
+--- a/demo.py
++++ "b/lab-copies\\severity\\demo.py"
+@@ -1,4 +1,5 @@
+ """Bounded teaching model, not a native mobile test."""
+-risks=[("playback",5,4),("login",5,3),("colour preference",1,2)]
++risks=[("playback",5,4),("login",5,3),("colour preference",1,2),("button flicker",2,4),("saved data lost",5,1)]
+ for name,impact,likelihood in sorted(risks,key=lambda r:r[1]*r[2],reverse=True):
+     print(name,impact,"x",likelihood,"=",impact*likelihood)
++
+--- run
+playback 5 x 4 = 20
+login 5 x 3 = 15
+button flicker 2 x 4 = 8
+saved data lost 5 x 1 = 5
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- exercise 1: login likelihood 3 to 5
+login 5 x 5 = 25
+playback 5 x 4 = 20
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- exercise 2: playback likelihood 4 to 3
+playback 5 x 3 = 15
+login 5 x 3 = 15
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- restore and rerun original
+playback 5 x 4 = 20
+login 5 x 3 = 15
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+repo file unchanged: True
+original equals repo copy: True
+Get-FileHash : The input object cannot be bound to any parameters for the command either because the command does not 
+take pipeline input or the input and its properties do not match any of the parameters that take pipeline input.
+At C:\Users\%USERNAME%\AppData\Local\Temp\ps-script-5fd8c4aa-f6ba-4734-bce9-ffa6dc451069.ps1:661 char:109
++ ... oin "`n") | Get-FileHash -InputStream ([IO.MemoryStream]::new([Text.E ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (playback 5 x 4 ...rence 1 x 2 = 2:String) [Get-FileHash], ParameterBin 
+   dingException
+    + FullyQualifiedErrorId : InputObjectNotBound,Get-FileHash
+ 
+Get-FileHash : The input object cannot be bound to any parameters for the command either because the command does not 
+take pipeline input or the input and its properties do not match any of the parameters that take pipeline input.
+At C:\Users\%USERNAME%\AppData\Local\Temp\ps-script-5fd8c4aa-f6ba-4734-bce9-ffa6dc451069.ps1:661 char:109
++ ... oin "`n") | Get-FileHash -InputStream ([IO.MemoryStream]::new([Text.E ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (playback 5 x 4 ...rence 1 x 2 = 2:String) [Get-FileHash], ParameterBin 
+   dingException
+    + FullyQualifiedErrorId : InputObjectNotBound,Get-FileHash
+ 
+Get-FileHash : The input object cannot be bound to any parameters for the command either because the command does not 
+take pipeline input or the input and its properties do not match any of the parameters that take pipeline input.
+At C:\Users\%USERNAME%\AppData\Local\Temp\ps-script-5fd8c4aa-f6ba-4734-bce9-ffa6dc451069.ps1:661 char:109
++ ... oin "`n") | Get-FileHash -InputStream ([IO.MemoryStream]::new([Text.E ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (playback 5 x 4 ...rence 1 x 2 = 2:String) [Get-FileHash], ParameterBin 
+   dingException
+    + FullyQualifiedErrorId : InputObjectNotBound,Get-FileHash
+ 
+
+
+NOTE: the 'hashes equal: False' line and the Get-FileHash errors above come from a helper in this capture script that failed to hash a stream; the three outputs are visibly identical and are compared by string in E1b-severity-and-compare.txt.

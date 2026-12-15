@@ -1,0 +1,55 @@
+Title: What the cache key actually sees: Gradle build cache inputs
+
+Description:
+Touch every source file and Gradle restores everything from cache. Add a new
+file beside the sources and nothing notices. Add one comment and exactly two
+modules rerun. This lesson measures all three, live, and explains the one
+rule behind them: a cache key is a hash of declared inputs only.
+
+LedgerLite 5.5, thirteen modules, one command throughout:
+clean :apps:api:assemble
+
+Measured, three cycles each, identical counts:
+Cold 13 executed. Clean again 13 from cache. Touch only 13 from cache.
+Undeclared file added and changed 13 from cache both times. Declared as an
+input, then changed: 1 executed, 12 from cache. Comment only in Tax.java:
+2 executed, 11 from cache. Reverted to exact earlier content: 13 from cache.
+
+Chapters:
+00:00 What the cache key actually sees
+00:44 Two wrong ideas, opposite directions
+01:19 Three words, defined once
+01:59 Declared inputs in, key out
+02:38 Thirteen modules, one command
+03:28 Baseline: stored, then restored
+04:01 Touch everything. Predict.
+04:24 Content, not the clock
+04:49 A new file beside the sources
+05:16 Invisible to every key
+05:42 Speed when right, stale when wrong
+06:20 Declare it, and the key sees it
+07:10 One comment. Predict.
+07:42 Two ran, eleven restored
+08:08 Follow the bytes, one hop
+08:54 Old content, old key, old result
+09:29 Seven states, one rule
+10:07 What this did not show
+10:55 Four changes, four answers
+11:36 Predict, run, check the labels
+
+Code: https://github.com/mtjikuzu/ledgerlite
+Playlist: LedgerLite: Gradle and CI
+https://www.youtube.com/playlist?list=PLDdfI1NBwXbg
+
+Voice and typing are automated. Every run and number shown is real.
+
+Upload notes (not part of description):
+- Upload unlisted first, publish English captions from the sidecar SRT,
+  add to playlist LedgerLite: Gradle and CI, check processing and
+  copyright, then make public.
+- Audience: not made for kids. Paid promotion: no.
+- Custom thumbnail thumbnail.png (1280x720) is ready; upload may still be
+  blocked by YouTube phone verification. If blocked, keep the generated
+  thumbnail and note it.
+- Demo takes are sped up to fit narration; exact factors are in qc-report.md.
+  Seconds on screen are not used as proof; task labels and counts are.

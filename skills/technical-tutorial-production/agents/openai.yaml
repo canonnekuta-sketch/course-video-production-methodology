@@ -1,0 +1,7 @@
+interface:
+  display_name: "Technical Tutorial Production"
+  short_description: "Build complete screen-based technical lessons"
+  default_prompt: "Use $technical-tutorial-production to plan, record, narrate, synchronize, and critique this technical tutorial video."
+
+policy:
+  allow_implicit_invocation: true

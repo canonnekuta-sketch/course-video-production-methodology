@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chapter or series world-state (white canvas)",
+  "description": "Shape used by Mobile QE lesson 09 (storyboard/world-state/mobile-qe.json). Later lessons set 'inherits' to the previous lesson's file and copy canvas, brand, colours, voice and delivery unchanged.",
+  "type": "object",
+  "required": ["series", "lesson", "canvas", "brand", "colours", "locks", "voice", "delivery"],
+  "properties": {
+    "series": {"type": "string"},
+    "lesson": {"type": "string"},
+    "version": {"type": "string"},
+    "inherits": {"type": "string", "description": "Relative path to the world-state this lesson inherits, if any"},
+    "inherit_rule": {"type": "string"},
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height", "fps", "background", "bottom_clear_px"],
+      "properties": {
+        "width": {"const": 1920},
+        "height": {"const": 1080},
+        "fps": {"const": 30},
+        "background": {"const": "#FFFFFF"},
+        "bottom_clear_px": {"const": 200},
+        "margin_x_px": {"type": "integer"}
+      }
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "ink": {"const": "#161616"},
+        "type": {"type": "array", "items": {"enum": ["IBM Plex Sans", "IBM Plex Mono"]}},
+        "note": {"type": "string"}
+      }
+    },
+    "colours": {
+      "type": "object",
+      "description": "Five meaning colours. blue #1D4ED8 input or definition; green #047857 success; red #B91C1C failed; orange #B45309 runs or caution; purple #6D28D9 key claim or recap. At most two accents per board state.",
+      "properties": {
+        "blue": {"$ref": "#/$defs/colour"},
+        "green": {"$ref": "#/$defs/colour"},
+        "red": {"$ref": "#/$defs/colour"},
+        "orange": {"$ref": "#/$defs/colour"},
+        "purple": {"$ref": "#/$defs/colour"},
+        "max_accents_per_state": {"const": 2}
+      }
+    },
+    "locks": {
+      "type": "object",
+      "properties": {
+        "labels": {"type": "array", "items": {"type": "string"}, "description": "Locked labels reused with the same spelling"},
+        "naming_rule": {"type": "string"},
+        "model": {"type": "string"},
+        "numbers": {"type": "string", "description": "Numbers lock: which real values may appear and which kinds of number are banned"}
+      }
+    },
+    "selective_motion": {"type": "string"},
+    "voice": {
+      "type": "object",
+      "properties": {
+        "provider": {"const": "Fish Audio"},
+        "model": {"const": "s3-pro"},
+        "reference_id": {"const": "0efe38923c0b445ab09382e851ae1e30"},
+        "speed": {"const": 0.9},
+        "tags": {"type": "array", "items": {"enum": ["[calm]", "[thoughtful]"]}}
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "video": {"type": "string"},
+        "audio": {"type": "string"},
+        "faststart": {"const": true},
+        "captions": {"type": "string"}
+      }
+    },
+    "lessons": {"type": "array", "items": {"type": "object"}}
+  },
+  "$defs": {
+    "colour": {
+      "type": "object",
+      "required": ["hex", "meaning"],
+      "properties": {"hex": {"type": "string"}, "meaning": {"type": "string"}}
+    }
+  }
+}

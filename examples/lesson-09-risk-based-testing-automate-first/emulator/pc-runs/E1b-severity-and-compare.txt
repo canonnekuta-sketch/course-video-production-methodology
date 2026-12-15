@@ -1,0 +1,20 @@
+diff --git a/demo.py b/lab-copies/severity/demo.py
+index ee7ef1a..647b41b 100644
+--- a/demo.py
++++ b/lab-copies/severity/demo.py
+@@ -1,4 +1,4 @@
+ """Bounded teaching model, not a native mobile test."""
+-risks=[("playback",5,4),("login",5,3),("colour preference",1,2)]
++risks=[("playback",5,4),("login",5,3),("colour preference",1,2),("button flicker",2,4),("saved data lost",5,1)]
+ for name,impact,likelihood in sorted(risks,key=lambda r:r[1]*r[2],reverse=True):
+     print(name,impact,"x",likelihood,"=",impact*likelihood)
+--- rerun
+playback 5 x 4 = 20
+login 5 x 3 = 15
+button flicker 2 x 4 = 8
+saved data lost 5 x 1 = 5
+colour preference 1 x 2 = 2
+$LASTEXITCODE=0
+--- identical output across 3 runs (string compare)
+equal: True
+matches reference_run.json: True

@@ -1,0 +1,21 @@
+adb devices:
+List of devices attached; emulator-5554	device; 
+--- adb install -r -t app-debug.apk
+Performing Streamed Install
+Success
+$LASTEXITCODE=0
+--- adb install -r -t app-debug-androidTest.apk
+Performing Streamed Install
+Success
+$LASTEXITCODE=0
+instrumentation: instrumentation:org.example.qelab.test/androidx.test.runner.AndroidJUnitRunner (target=org.example.qelab)
+--- am instrument validLogin
+
+org.example.qelab.LabTest:.
+
+Time: 9.714
+
+OK (1 test)
+
+
+$LASTEXITCODE=0

@@ -1,0 +1,1298 @@
+[
+{
+"i": 0,
+"t": 0.0,
+"turn": "t01",
+"ph": null,
+"board": "01",
+"bg": "b-80681d1ed3c6.png"
+},
+{
+"i": 1,
+"t": 13.03,
+"turn": "t01",
+"ph": "Lesson 3 chose which",
+"board": "01",
+"bg": "b-112b27be9f4d.png"
+},
+{
+"i": 2,
+"t": 21.6,
+"turn": "t01",
+"ph": "Take three from an",
+"board": "01",
+"bg": "b-3239eaddddf5.png"
+},
+{
+"i": 3,
+"t": 28.4,
+"turn": "t01",
+"ph": "The order in which",
+"board": "01",
+"bg": "b-2d1189b81f6a.png"
+},
+{
+"i": 4,
+"t": 37.13,
+"turn": "t02",
+"ph": null,
+"board": "02",
+"bg": "b-9ef812be2544.png"
+},
+{
+"i": 5,
+"t": 40.47,
+"turn": "t02",
+"ph": "First, say what a",
+"board": "02",
+"bg": "b-7f9428d2ecfd.png"
+},
+{
+"i": 6,
+"t": 47.1,
+"turn": "t02",
+"ph": "Second, run the course's",
+"board": "02",
+"bg": "b-d21879639083.png"
+},
+{
+"i": 7,
+"t": 59.0,
+"turn": "t02",
+"ph": "Third, apply the same",
+"board": "02",
+"bg": "b-1c9893de837e.png"
+},
+{
+"i": 8,
+"t": 72.47,
+"turn": "t02",
+"ph": "The ratings are invented",
+"board": "02",
+"bg": "b-0c6fc0996e24.png"
+},
+{
+"i": 9,
+"t": 77.2,
+"turn": "t03",
+"ph": null,
+"board": "03",
+"bg": "b-bbe99deab209.png"
+},
+{
+"i": 10,
+"t": 80.23,
+"turn": "t03",
+"ph": "A risk is a",
+"board": "03",
+"bg": "b-58b88b5a3024.png"
+},
+{
+"i": 11,
+"t": 87.83,
+"turn": "t03",
+"ph": "Impact is how bad",
+"board": "03",
+"bg": "b-feea64f033af.png"
+},
+{
+"i": 12,
+"t": 96.43,
+"turn": "t03",
+"ph": "Likelihood is how probable",
+"board": "03",
+"bg": "b-b380aed7f448.png"
+},
+{
+"i": 13,
+"t": 107.37,
+"turn": "t03",
+"ph": "An ordinal score is",
+"board": "03",
+"bg": "b-6b42725bb6f4.png"
+},
+{
+"i": 14,
+"t": 120.6,
+"turn": "t03",
+"ph": "Risk-based testing is a",
+"board": "03",
+"bg": "b-3c1e2be31301.png"
+},
+{
+"i": 15,
+"t": 137.1,
+"turn": "t04",
+"ph": null,
+"board": "04",
+"bg": "b-2864e595981a.png"
+},
+{
+"i": 16,
+"t": 155.63,
+"turn": "t04",
+"ph": "The rule multiplies impact",
+"board": "04",
+"bg": "b-2683fd0571a2.png"
+},
+{
+"i": 17,
+"t": 163.07,
+"turn": "t04",
+"ph": "Which behaviour ranks highest",
+"board": "04",
+"bg": "b-996a26207271.png"
+},
+{
+"i": 18,
+"t": 169.27,
+"turn": "t05",
+"ph": null,
+"board": "05",
+"bg": "b-1096a2b4e0f7.png"
+},
+{
+"i": 19,
+"t": 172.13,
+"turn": "t05",
+"ph": "The model is the",
+"board": "05",
+"bg": "b-9ab3f032a85c.png"
+},
+{
+"i": 20,
+"t": 181.93,
+"turn": "t05",
+"ph": "I check the version",
+"board": "05",
+"bg": "b-898d2b2c4038.png"
+},
+{
+"i": 21,
+"t": 184.67,
+"turn": "t05",
+"ph": "It reports Python",
+"board": "05",
+"bg": "b-2e89f7d2641e.png"
+},
+{
+"i": 22,
+"t": 189.77,
+"turn": "t06",
+"ph": null,
+"board": "05",
+"bg": "b-b71f4746ec70.png"
+},
+{
+"i": 23,
+"t": 199.23,
+"turn": "t06",
+"ph": "Line 2 creates a",
+"board": "05",
+"bg": "b-a1c494215776.png"
+},
+{
+"i": 24,
+"t": 206.63,
+"turn": "t06",
+"ph": "Each item is a",
+"board": "05",
+"bg": "b-08517832b9aa.png"
+},
+{
+"i": 25,
+"t": 218.03,
+"turn": "t07",
+"ph": null,
+"board": "05",
+"bg": "b-e84bfd7f0966.png"
+},
+{
+"i": 26,
+"t": 236.47,
+"turn": "t07",
+"ph": "The loop passes the",
+"board": "05",
+"bg": "b-ba4a8052e373.png"
+},
+{
+"i": 27,
+"t": 248.97,
+"turn": "t07",
+"ph": "Here the key is",
+"board": "05",
+"bg": "b-cd16757964b8.png"
+},
+{
+"i": 28,
+"t": 268.53,
+"turn": "t07",
+"ph": "The setting reverse equals",
+"board": "05",
+"bg": "b-f63cb04daa6e.png"
+},
+{
+"i": 29,
+"t": 284.7,
+"turn": "t07",
+"ph": "Line 4 prints the",
+"board": "05",
+"bg": "b-593c8ae5b44a.png"
+},
+{
+"i": 30,
+"t": 293.67,
+"turn": "t08",
+"ph": null,
+"board": "06",
+"bg": "b-a2c5fac5ccba.png"
+},
+{
+"i": 31,
+"t": 296.8,
+"turn": "t08",
+"ph": "The first reads playback",
+"board": "06",
+"bg": "b-40c7c498816d.png"
+},
+{
+"i": 32,
+"t": 302.13,
+"turn": "t08",
+"ph": "The second reads login",
+"board": "06",
+"bg": "b-fc9e052d340a.png"
+},
+{
+"i": 33,
+"t": 307.73,
+"turn": "t08",
+"ph": "The third reads colour",
+"board": "06",
+"bg": "b-7489a0c14fed.png"
+},
+{
+"i": 34,
+"t": 313.4,
+"turn": "t08",
+"ph": "The exit status, the",
+"board": "06",
+"bg": "b-157f851c1f98.png"
+},
+{
+"i": 35,
+"t": 318.17,
+"turn": "t08",
+"ph": "is 0, which means",
+"board": "06",
+"bg": "b-b0007e6e7a4b.png"
+},
+{
+"i": 36,
+"t": 322.9,
+"turn": "t09",
+"ph": null,
+"board": "07",
+"bg": "b-aea48d124c9b.png"
+},
+{
+"i": 37,
+"t": 325.63,
+"turn": "t09",
+"ph": "Playback ranks highest, with",
+"board": "07",
+"bg": "b-fcd52dc3a031.png"
+},
+{
+"i": 38,
+"t": 328.83,
+"turn": "t09",
+"ph": "Login follows with 15",
+"board": "07",
+"bg": "b-e2037f9e2e9d.png"
+},
+{
+"i": 39,
+"t": 335.43,
+"turn": "t09",
+"ph": "A person typed the",
+"board": "07",
+"bg": "b-ccafa1edcee7.png"
+},
+{
+"i": 40,
+"t": 346.0,
+"turn": "t09",
+"ph": "The score is ordinal",
+"board": "07",
+"bg": "b-7ee8597e2e81.png"
+},
+{
+"i": 41,
+"t": 362.43,
+"turn": "t10",
+"ph": null,
+"board": "08",
+"bg": "b-643fc4a274c3.png"
+},
+{
+"i": 42,
+"t": 369.87,
+"turn": "t10",
+"ph": "First, identify the journeys",
+"board": "08",
+"bg": "b-f19aafcc9267.png"
+},
+{
+"i": 43,
+"t": 375.8,
+"turn": "t10",
+"ph": "The course's source chapter",
+"board": "08",
+"bg": "b-dcfcd6bf28b1.png"
+},
+{
+"i": 44,
+"t": 389.63,
+"turn": "t10",
+"ph": "Second, rate the likelihood",
+"board": "08",
+"bg": "b-24d811c9ed55.png"
+},
+{
+"i": 45,
+"t": 394.5,
+"turn": "t10",
+"ph": "Third, rate the impact",
+"board": "08",
+"bg": "b-50f17a7e6bc4.png"
+},
+{
+"i": 46,
+"t": 398.4,
+"turn": "t10",
+"ph": "Fourth, rank them",
+"board": "08",
+"bg": "b-30ae290dac13.png"
+},
+{
+"i": 47,
+"t": 400.63,
+"turn": "t10",
+"ph": "Fifth, choose a test",
+"board": "08",
+"bg": "b-efcef83efdaa.png"
+},
+{
+"i": 48,
+"t": 405.13,
+"turn": "t10",
+"ph": "The model covers the",
+"board": "08",
+"bg": "b-19ca82b11c43.png"
+},
+{
+"i": 49,
+"t": 408.3,
+"turn": "t10",
+"ph": "A level is where",
+"board": "08",
+"bg": "b-efcef83efdaa.png"
+},
+{
+"i": 50,
+"t": 421.97,
+"turn": "t11",
+"ph": null,
+"board": "09",
+"bg": "b-089b63e95c3a.png"
+},
+{
+"i": 51,
+"t": 432.0,
+"turn": "t11",
+"ph": "It sorts tests by",
+"board": "09",
+"bg": "b-81a3fec1abe5.png"
+},
+{
+"i": 52,
+"t": 440.83,
+"turn": "t11",
+"ph": "Big tests have a",
+"board": "09",
+"bg": "b-8edacb1b03cc.png"
+},
+{
+"i": 53,
+"t": 462.0,
+"turn": "t11",
+"ph": "Its example is a",
+"board": "09",
+"bg": "b-5ee919409909.png"
+},
+{
+"i": 54,
+"t": 467.07,
+"turn": "t11",
+"ph": "is a unit test",
+"board": "09",
+"bg": "b-c19315987a15.png"
+},
+{
+"i": 55,
+"t": 473.67,
+"turn": "t11",
+"ph": "A complete sign-in on",
+"board": "09",
+"bg": "b-c024339e9adf.png"
+},
+{
+"i": 56,
+"t": 480.1,
+"turn": "t11",
+"ph": "and sits at the",
+"board": "09",
+"bg": "b-12d7b6cd12b3.png"
+},
+{
+"i": 57,
+"t": 483.33,
+"turn": "t11",
+"ph": "The ranking says which",
+"board": "09",
+"bg": "b-ebc1f36d80e0.png"
+},
+{
+"i": 58,
+"t": 491.1,
+"turn": "t12",
+"ph": null,
+"board": "10",
+"bg": "b-fd09fe34f201.png"
+},
+{
+"i": 59,
+"t": 493.5,
+"turn": "t12",
+"ph": "move a test up or",
+"board": "10",
+"bg": "b-ebde8b0ec204.png"
+},
+{
+"i": 60,
+"t": 501.67,
+"turn": "t12",
+"ph": "Flakiness means that a",
+"board": "10",
+"bg": "b-e4d246430cde.png"
+},
+{
+"i": 61,
+"t": 512.97,
+"turn": "t12",
+"ph": "A high risk that is cheap",
+"board": "10",
+"bg": "b-8b75e8f33295.png"
+},
+{
+"i": 62,
+"t": 521.8,
+"turn": "t12",
+"ph": "The guide notes that media",
+"board": "10",
+"bg": "b-3c6b4dc116ba.png"
+},
+{
+"i": 63,
+"t": 534.6,
+"turn": "t12",
+"ph": "The guide also gives",
+"board": "10",
+"bg": "b-ab1a3229559b.png"
+},
+{
+"i": 64,
+"t": 538.03,
+"turn": "t12",
+"ph": "In its example, unit",
+"board": "10",
+"bg": "b-9c9b0bb14f25.png"
+},
+{
+"i": 65,
+"t": 546.17,
+"turn": "t12",
+"ph": "and the broadest device",
+"board": "10",
+"bg": "b-85f9e038a8cf.png"
+},
+{
+"i": 66,
+"t": 551.07,
+"turn": "t12",
+"ph": "It calls these baselines",
+"board": "10",
+"bg": "b-83b21d52311e.png"
+},
+{
+"i": 67,
+"t": 555.57,
+"turn": "t13",
+"ph": null,
+"board": "11",
+"bg": "b-f02167f2ade5.png"
+},
+{
+"i": 68,
+"t": 561.97,
+"turn": "t13",
+"ph": "two rows are added",
+"board": "11",
+"bg": "b-9c9da4b1c9ef.png"
+},
+{
+"i": 69,
+"t": 564.37,
+"turn": "t13",
+"ph": "Button flicker has impact",
+"board": "11",
+"bg": "b-4452ddc80003.png"
+},
+{
+"i": 70,
+"t": 569.0,
+"turn": "t13",
+"ph": "Saved data lost, a",
+"board": "11",
+"bg": "b-d0fb927224bd.png"
+},
+{
+"i": 71,
+"t": 577.67,
+"turn": "t13",
+"ph": "Second prediction",
+"board": "11",
+"bg": "b-b3974fc247c5.png"
+},
+{
+"i": 72,
+"t": 587.9,
+"turn": "t14",
+"ph": null,
+"board": "12",
+"bg": "b-660b47e47d43.png"
+},
+{
+"i": 73,
+"t": 591.0,
+"turn": "t14",
+"ph": "Playback reads 20",
+"board": "12",
+"bg": "b-391e99ca54b8.png"
+},
+{
+"i": 74,
+"t": 595.73,
+"turn": "t14",
+"ph": "Button flicker reads 2",
+"board": "12",
+"bg": "b-aa05652acabc.png"
+},
+{
+"i": 75,
+"t": 600.07,
+"turn": "t14",
+"ph": "Saved data lost reads",
+"board": "12",
+"bg": "b-68912376b0be.png"
+},
+{
+"i": 76,
+"t": 605.03,
+"turn": "t14",
+"ph": "and colour preference reads",
+"board": "12",
+"bg": "b-c9c388e30b9d.png"
+},
+{
+"i": 77,
+"t": 609.97,
+"turn": "t15",
+"ph": null,
+"board": "13",
+"bg": "b-fbc224b2b752.png"
+},
+{
+"i": 78,
+"t": 613.5,
+"turn": "t15",
+"ph": "Its impact of 5",
+"board": "13",
+"bg": "b-fbc224b2b752.png"
+},
+{
+"i": 79,
+"t": 631.17,
+"turn": "t15",
+"ph": "The product also hides",
+"board": "13",
+"bg": "b-1e0525054dd8.png"
+},
+{
+"i": 80,
+"t": 634.07,
+"turn": "t15",
+"ph": "A rare, severe failure",
+"board": "13",
+"bg": "b-629a5b9bf21c.png"
+},
+{
+"i": 81,
+"t": 644.67,
+"turn": "t15",
+"ph": "A team can add",
+"board": "13",
+"bg": "b-a1994d3bd87e.png"
+},
+{
+"i": 82,
+"t": 669.27,
+"turn": "t16",
+"ph": null,
+"board": "14",
+"bg": "b-61fbd2f94be5.png"
+},
+{
+"i": 83,
+"t": 676.17,
+"turn": "t16",
+"ph": "QE Lab has a sign-in",
+"board": "14",
+"bg": "b-b6f9f5661259.png"
+},
+{
+"i": 84,
+"t": 681.67,
+"turn": "t16",
+"ph": "and it plays no",
+"board": "14",
+"bg": "b-e734231d2ddc.png"
+},
+{
+"i": 85,
+"t": 697.23,
+"turn": "t16",
+"ph": "Its automated check is",
+"board": "14",
+"bg": "b-deb5a0665041.png"
+},
+{
+"i": 86,
+"t": 704.27,
+"turn": "t16",
+"ph": "It types the user",
+"board": "14",
+"bg": "b-55d72e20354f.png"
+},
+{
+"i": 87,
+"t": 710.07,
+"turn": "t16",
+"ph": "and expects the status",
+"board": "14",
+"bg": "b-398261d3c359.png"
+},
+{
+"i": 88,
+"t": 713.23,
+"turn": "t16",
+"ph": "That test passes today",
+"board": "14",
+"bg": "b-b77f851064ce.png"
+},
+{
+"i": 89,
+"t": 723.8,
+"turn": "t16",
+"ph": "In copy A, the",
+"board": "14",
+"bg": "b-25a1f7e90a54.png"
+},
+{
+"i": 90,
+"t": 729.17,
+"turn": "t16",
+"ph": "In copy B, the",
+"board": "14",
+"bg": "b-88bbc67510fe.png"
+},
+{
+"i": 91,
+"t": 734.13,
+"turn": "t16",
+"ph": "Third prediction: on which",
+"board": "14",
+"bg": "b-9683eb029072.png"
+},
+{
+"i": 92,
+"t": 745.93,
+"turn": "t17",
+"ph": null,
+"board": "15",
+"bg": "b-27c5e2f4daf3.png"
+},
+{
+"i": 93,
+"t": 757.73,
+"turn": "t17",
+"ph": "Gradle, the Android build",
+"board": "15",
+"bg": "b-f48c13389721.png"
+},
+{
+"i": 94,
+"t": 762.47,
+"turn": "t17",
+"ph": "The first task builds",
+"board": "15",
+"bg": "b-2c39dc8b59db.png"
+},
+{
+"i": 95,
+"t": 768.9,
+"turn": "t17",
+"ph": "The second builds the",
+"board": "15",
+"bg": "b-083e89bf62d4.png"
+},
+{
+"i": 96,
+"t": 772.03,
+"turn": "t17",
+"ph": "Gradle ends with BUILD",
+"board": "15",
+"bg": "b-da47fe777d91.png"
+},
+{
+"i": 97,
+"t": 774.63,
+"turn": "t17",
+"ph": "and the exit status is",
+"board": "15",
+"bg": "b-7dee6765740a.png"
+},
+{
+"i": 98,
+"t": 777.97,
+"turn": "t17",
+"ph": "It leaves two files",
+"board": "15",
+"bg": "b-e91510f05d6d.png"
+},
+{
+"i": 99,
+"t": 788.4,
+"turn": "t17",
+"ph": "adb, the Android Debug",
+"board": "16",
+"bg": "b-d216563ebee4.png"
+},
+{
+"i": 100,
+"t": 794.83,
+"turn": "t17",
+"ph": "It lists one device",
+"board": "16",
+"bg": "b-de8a4075e4d7.png"
+},
+{
+"i": 101,
+"t": 805.57,
+"turn": "t17",
+"ph": "The flag -r replaces",
+"board": "16",
+"bg": "b-ede7b5407919.png"
+},
+{
+"i": 102,
+"t": 814.9,
+"turn": "t17",
+"ph": "adb shell runs one",
+"board": "16",
+"bg": "b-e4d988b62b4b.png"
+},
+{
+"i": 103,
+"t": 818.93,
+"turn": "t17",
+"ph": "There, am instrument runs",
+"board": "16",
+"bg": "b-5196ba33dd72.png"
+},
+{
+"i": 104,
+"t": 839.53,
+"turn": "t17",
+"ph": "The setting class names",
+"board": "16",
+"bg": "b-e4d988b62b4b.png"
+},
+{
+"i": 105,
+"t": 847.23,
+"turn": "t17",
+"ph": "The last part is",
+"board": "16",
+"bg": "b-9031183cddf1.png"
+},
+{
+"i": 106,
+"t": 853.1,
+"turn": "t17",
+"ph": "Both installs print Success",
+"board": "16",
+"bg": "b-f0c8675be93a.png"
+},
+{
+"i": 107,
+"t": 855.8,
+"turn": "t17",
+"ph": "The test run prints",
+"board": "16",
+"bg": "b-d924c537c45b.png"
+},
+{
+"i": 108,
+"t": 857.87,
+"turn": "t17",
+"ph": "then OK, 1 test",
+"board": "16",
+"bg": "b-ed7e6049a930.png"
+},
+{
+"i": 109,
+"t": 864.67,
+"turn": "t18",
+"ph": null,
+"board": "17",
+"bg": "b-164d64dd4abb.png"
+},
+{
+"i": 110,
+"t": 870.37,
+"turn": "t18",
+"ph": "In copy A, the password",
+"board": "17",
+"bg": "b-07edf39cb82b.png"
+},
+{
+"i": 111,
+"t": 881.5,
+"turn": "t18",
+"ph": "The commands are the",
+"board": "17",
+"bg": "b-44f78b9dc071.png"
+},
+{
+"i": 112,
+"t": 888.77,
+"turn": "t18",
+"ph": "The build and the install",
+"board": "17",
+"bg": "b-ad39605e986c.png"
+},
+{
+"i": 113,
+"t": 891.1,
+"turn": "t18",
+"ph": "The test run prints Error",
+"board": "17",
+"bg": "b-2eee02fbfd3b.png"
+},
+{
+"i": 114,
+"t": 897.57,
+"turn": "t18",
+"ph": "the status text was",
+"board": "17",
+"bg": "b-c2d3afb4e60c.png"
+},
+{
+"i": 115,
+"t": 900.27,
+"turn": "t18",
+"ph": "and it was Invalid",
+"board": "17",
+"bg": "b-93d455a13544.png"
+},
+{
+"i": 116,
+"t": 903.73,
+"turn": "t18",
+"ph": "The run ends with",
+"board": "17",
+"bg": "b-297ca5a251f2.png"
+},
+{
+"i": 117,
+"t": 910.13,
+"turn": "t18",
+"ph": "In copy B, the password",
+"board": "18",
+"bg": "b-bbb1f5eeafea.png"
+},
+{
+"i": 118,
+"t": 914.07,
+"turn": "t18",
+"ph": "so any password signs",
+"board": "18",
+"bg": "b-a4b2fa974151.png"
+},
+{
+"i": 119,
+"t": 919.87,
+"turn": "t18",
+"ph": "The same three commands",
+"board": "18",
+"bg": "b-3cae6ac6e982.png"
+},
+{
+"i": 120,
+"t": 927.57,
+"turn": "t18",
+"ph": "dot, then OK, 1",
+"board": "18",
+"bg": "b-289d7c30e083.png"
+},
+{
+"i": 121,
+"t": 931.43,
+"turn": "t19",
+"ph": null,
+"board": "19",
+"bg": "b-97997b4b991c.png"
+},
+{
+"i": 122,
+"t": 933.67,
+"turn": "t19",
+"ph": "is copy A only",
+"board": "19",
+"bg": "b-edc7b96b507a.png"
+},
+{
+"i": 123,
+"t": 936.53,
+"turn": "t19",
+"ph": "The test fails when",
+"board": "19",
+"bg": "b-43b65a4a9be5.png"
+},
+{
+"i": 124,
+"t": 950.17,
+"turn": "t19",
+"ph": "adb can also type",
+"board": "18",
+"bg": "b-1221b382495b.png"
+},
+{
+"i": 125,
+"t": 955.03,
+"turn": "t19",
+"ph": "On copy B, the",
+"board": "18",
+"bg": "b-6bc9b2ec98cc.png"
+},
+{
+"i": 126,
+"t": 962.07,
+"turn": "t19",
+"ph": "and the original app",
+"board": "18",
+"bg": "b-5d1109a0e053.png"
+},
+{
+"i": 127,
+"t": 966.83,
+"turn": "t19",
+"ph": "Letting in a wrong",
+"board": "19",
+"bg": "b-97997b4b991c.png"
+},
+{
+"i": 128,
+"t": 980.13,
+"turn": "t19",
+"ph": "The adb exit status",
+"board": "19",
+"bg": "b-0ecde7a761c4.png"
+},
+{
+"i": 129,
+"t": 989.67,
+"turn": "t19",
+"ph": "A passing test proves",
+"board": "19",
+"bg": "b-4c41cd2b8ec2.png"
+},
+{
+"i": 130,
+"t": 994.7,
+"turn": "t20",
+"ph": null,
+"board": "20",
+"bg": "b-c1d94ce98b2c.png"
+},
+{
+"i": 131,
+"t": 998.33,
+"turn": "t20",
+"ph": "The first is that",
+"board": "20",
+"bg": "b-b44a9977472b.png"
+},
+{
+"i": 132,
+"t": 1006.07,
+"turn": "t20",
+"ph": "The model produces no",
+"board": "20",
+"bg": "b-7c727b4bf0cc.png"
+},
+{
+"i": 133,
+"t": 1014.87,
+"turn": "t20",
+"ph": "The second belief is",
+"board": "20",
+"bg": "b-cb058b67ffa9.png"
+},
+{
+"i": 134,
+"t": 1021.9,
+"turn": "t20",
+"ph": "Android's guide says to",
+"board": "20",
+"bg": "b-af1aca260e30.png"
+},
+{
+"i": 135,
+"t": 1038.47,
+"turn": "t20",
+"ph": "So, should every high-risk",
+"board": "20",
+"bg": "b-cb058b67ffa9.png"
+},
+{
+"i": 136,
+"t": 1046.23,
+"turn": "t20",
+"ph": "No. A form check",
+"board": "20",
+"bg": "b-93526d232b8d.png"
+},
+{
+"i": 137,
+"t": 1060.73,
+"turn": "t21",
+"ph": null,
+"board": "21",
+"bg": "b-5d47d6b9fa5d.png"
+},
+{
+"i": 138,
+"t": 1062.8,
+"turn": "t21",
+"ph": "First, in this model",
+"board": "21",
+"bg": "b-a438855bd0df.png"
+},
+{
+"i": 139,
+"t": 1075.53,
+"turn": "t21",
+"ph": "Second, the model printed",
+"board": "21",
+"bg": "b-de36f205611f.png"
+},
+{
+"i": 140,
+"t": 1100.7,
+"turn": "t21",
+"ph": "Third, the two APK",
+"board": "21",
+"bg": "b-6dcf1ecb92df.png"
+},
+{
+"i": 141,
+"t": 1126.03,
+"turn": "t22",
+"ph": null,
+"board": "22",
+"bg": "b-d76e4880449c.png"
+},
+{
+"i": 142,
+"t": 1129.1,
+"turn": "t22",
+"ph": "First, in a copy",
+"board": "22",
+"bg": "b-74453fd7595f.png"
+},
+{
+"i": 143,
+"t": 1139.5,
+"turn": "t22",
+"ph": "It prints login 5",
+"board": "22",
+"bg": "b-6f85e38e830a.png"
+},
+{
+"i": 144,
+"t": 1154.4,
+"turn": "t22",
+"ph": "Second, set login back",
+"board": "22",
+"bg": "b-4d4bcaee0a38.png"
+},
+{
+"i": 145,
+"t": 1164.87,
+"turn": "t22",
+"ph": "Playback and login both",
+"board": "22",
+"bg": "b-b893c19707cd.png"
+},
+{
+"i": 146,
+"t": 1174.7,
+"turn": "t22",
+"ph": "The model cannot break",
+"board": "22",
+"bg": "b-b6669ceae02b.png"
+},
+{
+"i": 147,
+"t": 1186.53,
+"turn": "t23",
+"ph": null,
+"board": "23a",
+"bg": "b-b51f1a29a3f6.png"
+},
+{
+"i": 148,
+"t": 1189.57,
+"turn": "t23",
+"ph": "First, check the Python",
+"board": "23a",
+"bg": "b-49083afa7776.png"
+},
+{
+"i": 149,
+"t": 1192.57,
+"turn": "t23",
+"ph": "Second, open a clean",
+"board": "23a",
+"bg": "b-d5fde64a3dc1.png"
+},
+{
+"i": 150,
+"t": 1197.6,
+"turn": "t23",
+"ph": "Third, read the inputs",
+"board": "23a",
+"bg": "b-877656889d0a.png"
+},
+{
+"i": 151,
+"t": 1203.0,
+"turn": "t23",
+"ph": "Fourth, write down a",
+"board": "23a",
+"bg": "b-75e8eac4290e.png"
+},
+{
+"i": 152,
+"t": 1206.37,
+"turn": "t23",
+"ph": "Fifth, run py",
+"board": "23a",
+"bg": "b-56cebf6b3f82.png"
+},
+{
+"i": 153,
+"t": 1213.3,
+"turn": "t23",
+"ph": "Sixth, explain every",
+"board": "23b",
+"bg": "b-956a0acd3ecf.png"
+},
+{
+"i": 154,
+"t": 1217.43,
+"turn": "t23",
+"ph": "Seventh, compare the result",
+"board": "23b",
+"bg": "b-becb366671c4.png"
+},
+{
+"i": 155,
+"t": 1221.93,
+"turn": "t23",
+"ph": "Eighth, choose a level",
+"board": "23b",
+"bg": "b-90d80241750c.png"
+},
+{
+"i": 156,
+"t": 1240.13,
+"turn": "t23",
+"ph": "Ninth, state the limits",
+"board": "23b",
+"bg": "b-43919c103c9c.png"
+},
+{
+"i": 157,
+"t": 1242.77,
+"turn": "t24",
+"ph": null,
+"board": "24",
+"bg": "b-9ecdce90d270.png"
+},
+{
+"i": 158,
+"t": 1245.3,
+"turn": "t24",
+"ph": "The ratings are invented",
+"board": "24",
+"bg": "b-52f67a7baa98.png"
+},
+{
+"i": 159,
+"t": 1253.5,
+"turn": "t24",
+"ph": "The Python model is",
+"board": "24",
+"bg": "b-c48940079d1d.png"
+},
+{
+"i": 160,
+"t": 1257.83,
+"turn": "t24",
+"ph": "The QE Lab runs",
+"board": "24",
+"bg": "b-924abd225a31.png"
+},
+{
+"i": 161,
+"t": 1274.4,
+"turn": "t24",
+"ph": "Playback, the top row",
+"board": "24",
+"bg": "b-d6726a93fa22.png"
+}
+]

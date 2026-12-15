@@ -1,0 +1,42 @@
+[HOOK] Open from the problem in the learner's world. State the question the lesson answers.
+No "welcome", no "in this lesson", no "let us", no "here is". Keep the repo lesson title.
+
+[GOAL] Say what the learner will be able to do, as measurable success criteria, in plain sentences.
+Do not say "by the end you will".
+
+[TERMS] Define every new term in plain words at or before its first use.
+
+[PREDICTION 1] Give the setup only, then ask the question. The answer comes after the run, never before it.
+(A prediction pause of about 3 s is placed after the question at timeline stage.)
+
+[MECHANISM] Teach what the thing is and why it exists, then how it works. Worked example before abstraction.
+No analogy standing in for the mechanism.
+
+[DEMO] Real commands and real output only. Markers such as [CMD: ...] and [EDITOR: ...] are production notes
+and are removed before the voice is made. Every number comes from the evidence log.
+
+[INTERPRETATION] Say what the result shows and what it does not show.
+
+[PREDICTION 2] ... [DEMO] ... [INTERPRETATION] ...
+
+[MISCONCEPTION] Name the common wrong belief, then correct it with evidence or a cited source.
+
+[RECAP / GOAL CHECK] Check each part of the opening goal against what was shown.
+
+[EXERCISE] One or two tasks the learner can run, with the verified expected output.
+
+[CHECKLIST] Ordered steps to reproduce the lesson.
+
+[LIMITS] What the demo does not show, any substitution, and what differs on the learner's machine.
+
+=== PRONUNCIATION (not spoken; written form, spoken form to test, where, action) ===
+Written forms stay as printed in the script unless a respelling is approved. Example from lesson 09:
+QE Lab | Q E Lab | QE Lab paragraphs | as video five
+
+Rules for every paragraph:
+- Complete sentences with verbs, varied length, no fragments or slogans.
+- Every beat hands off to the next with a subject reason ("this claim now needs proof"), never screen mechanics.
+- No em dashes or en dashes. No invented numbers, prices, statistics or vendor claims.
+- Banned: welcome, in this lesson, let us, here is, as you can see, notice, watch, on screen, point to,
+  highlight, outline, layout, in plain language, by the end you will, we are doing, we move to, video,
+  slide, board, recording, camera, pointer. Run tools/review/check_script.py <script> before the critic pass.

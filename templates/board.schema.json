@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Storyboard board JSON (white canvas)",
+  "description": "Shape of examples/lesson-09-risk-based-testing-automate-first/storyboard/boards/risk-based-testing-automate-first.json. status stays draft or waiting until the owner approves; render_allowed stays false until then.",
+  "type": "object",
+  "required": ["slug", "title", "status", "render_allowed", "world_state", "panels"],
+  "properties": {
+    "slug": {"type": "string"},
+    "title": {"type": "string", "description": "Keep the repo lesson title"},
+    "lesson": {"type": "string"},
+    "runtime": {"type": "string"},
+    "status": {"enum": ["draft", "waiting", "approved", "rejected"]},
+    "render_allowed": {"type": "boolean"},
+    "approved_by": {"type": ["string", "null"]},
+    "approval_quote": {"type": ["string", "null"], "description": "The owner's own words"},
+    "world_state": {"type": "string"},
+    "contact_sheet": {"type": "string"},
+    "script": {"type": "string"},
+    "frame_count": {"type": "integer"},
+    "numbers_lock": {"type": "string"},
+    "selective_motion": {"type": "string"},
+    "production_approval": {"type": "string"},
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "title", "claim", "diagram"],
+        "properties": {
+          "id": {"type": "string"},
+          "kind": {"enum": ["board", "demo"]},
+          "frame": {"type": "string"},
+          "title": {"type": "string", "description": "The beat name, not a slogan"},
+          "claim": {"type": "string", "description": "One sentence the diagram proves"},
+          "diagram": {
+            "type": "object",
+            "properties": {
+              "boxes": {"type": "array", "items": {"type": "string"}},
+              "arrows": {"type": "array", "items": {"type": "string"}},
+              "notes": {"type": "string"}
+            }
+          },
+          "highlight": {"type": "string", "description": "Highlight target and colour"},
+          "trigger_words": {"type": "string", "description": "Spoken words at which highlights land"},
+          "forbidden_visible": {"type": "string", "description": "What must not be visible yet, for example a score before the prediction"},
+          "transition_reason": {"type": "string", "description": "Subject reason for moving to the next panel"},
+          "script_paragraphs": {"type": "string"},
+          "status": {"type": "string"},
+          "render_allowed": {"type": "boolean"},
+          "evidence": {"type": ["string", "null"]},
+          "placeholder": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

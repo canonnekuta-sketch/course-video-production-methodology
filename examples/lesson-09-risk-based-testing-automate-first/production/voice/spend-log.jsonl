@@ -1,0 +1,36 @@
+{"event": "credit_before", "credit": "3.333280", "wall": "2026-12-13T21:42:06+0200"}
+{"event": "tts", "pass": "main", "id": "t01", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 441, "est_cost_usd": 0.00662}
+{"event": "tts", "pass": "main", "id": "t02", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 485, "est_cost_usd": 0.00728}
+{"event": "tts", "pass": "main", "id": "t03", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 660, "est_cost_usd": 0.0099}
+{"event": "tts", "pass": "main", "id": "t04", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 333, "est_cost_usd": 0.005}
+{"event": "tts", "pass": "main", "id": "t05", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 208, "est_cost_usd": 0.00312}
+{"event": "tts", "pass": "main", "id": "t06", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 325, "est_cost_usd": 0.00487}
+{"event": "tts", "pass": "main", "id": "t07", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 862, "est_cost_usd": 0.01293}
+{"event": "tts", "pass": "main", "id": "t08", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 271, "est_cost_usd": 0.00407}
+{"event": "tts", "pass": "main", "id": "t09", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 457, "est_cost_usd": 0.00685}
+{"event": "tts", "pass": "main", "id": "t10", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 684, "est_cost_usd": 0.01026}
+{"event": "tts", "pass": "main", "id": "t11", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 866, "est_cost_usd": 0.01299}
+{"event": "tts", "pass": "main", "id": "t12", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 786, "est_cost_usd": 0.01179}
+{"event": "tts", "pass": "main", "id": "t13", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 319, "est_cost_usd": 0.00479}
+{"event": "tts", "pass": "main", "id": "t14", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 175, "est_cost_usd": 0.00263}
+{"event": "tts", "pass": "main", "id": "t15", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 702, "est_cost_usd": 0.01053}
+{"event": "tts", "pass": "main", "id": "t16", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 811, "est_cost_usd": 0.01217}
+{"event": "tts", "pass": "main", "id": "t17", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 1182, "est_cost_usd": 0.01773}
+{"event": "tts", "pass": "main", "id": "t18", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 739, "est_cost_usd": 0.01109}
+{"event": "tts", "pass": "main", "id": "t19", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 715, "est_cost_usd": 0.01073}
+{"event": "tts", "pass": "main", "id": "t20", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 804, "est_cost_usd": 0.01206}
+{"event": "tts", "pass": "main", "id": "t21", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 760, "est_cost_usd": 0.0114}
+{"event": "tts", "pass": "main", "id": "t22", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 596, "est_cost_usd": 0.00894}
+{"event": "tts", "pass": "main", "id": "t23", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 619, "est_cost_usd": 0.00928}
+{"event": "tts", "pass": "main", "id": "t24", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 495, "est_cost_usd": 0.00743}
+{"event": "credit_after", "credit": "3.167965"}
+{"event": "credit_before", "credit": "3.083920", "wall": "2026-12-13T22:22:23+0200"}
+{"event": "tts", "pass": "fix", "id": "t03", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 660, "est_cost_usd": 0.0099}
+{"event": "tts", "pass": "fix", "id": "t04", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 333, "est_cost_usd": 0.005}
+{"event": "tts", "pass": "fix", "id": "t13", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 319, "est_cost_usd": 0.00479}
+{"event": "tts", "pass": "fix", "id": "t16", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 811, "est_cost_usd": 0.01217}
+{"event": "tts", "pass": "fix", "id": "t17", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 1182, "est_cost_usd": 0.01773}
+{"event": "credit_after", "credit": "3.083920"}
+{"event": "credit_before", "credit": "3.034345", "wall": "2026-12-13T22:31:26+0200"}
+{"event": "tts", "pass": "fix", "id": "t03", "ok": true, "model": "s3-pro", "reference_id": "0efe38923c0b445ab09382e851ae1e30", "speed": 0.9, "utf8_bytes": 645, "est_cost_usd": 0.00967}
+{"event": "credit_after", "credit": "3.034345"}
