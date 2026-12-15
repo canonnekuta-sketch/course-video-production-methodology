@@ -33,13 +33,17 @@ for k in faceless-course-video storyboard-gate instructor-narration doodle-hand-
   if head -5 "$SKILLS/$k/SKILL.md" | grep -q 'DISABLED'; then echo "skip disabled $k"; continue; fi
   mkdir -p "$IN/skills/$k"; cp -a "$SKILLS/$k"/. "$IN/skills/$k/"
 done
+# 3. Original lesson and Drive scripts, for hand comparison with tools/ (not applied automatically)
+mkdir -p "$IN/sources/lesson" "$IN/sources/drive-upload"
+( cd "$EXAMPLE" && find . -type f \( -name '*.py' -o -name '*.sh' \) ! -path '*/archive/*' -exec cp --parents {} "$IN/sources/lesson/" \; )
+[ -d "$MQE/drive-upload" ] && ( cd "$MQE/drive-upload" && find . -type f \( -name '*.py' -o -name '*.sh' \) -exec cp --parents {} "$IN/sources/drive-upload/" \; )
 find "$IN" -name __pycache__ -prune -exec rm -rf {} +
 # 4. Privacy renames (tools/sync_privacy_rename.py). Host and PC names are supplied at run time so they are not
 #    stored in this repository:
 #    SYNC_HOST_NAMES="name1,name2"    recording or server host names, replaced by "recording host"
 #    SYNC_PC_OWNER=<owner PC name>    replaced by <owner-windows-pc>; any other DESKTOP-XXXXXXX name becomes <windows-pc>
 #    SYNC_PRIVATE_WORDS="word1,word2" other private machine words, replaced by <excluded-build-host>
-if [ -z "\${SYNC_HOST_NAMES:-}\${SYNC_PC_OWNER:-}\${SYNC_PRIVATE_WORDS:-}" ]; then echo "WARNING: no SYNC_HOST_NAMES, SYNC_PC_OWNER or SYNC_PRIVATE_WORDS set; names are not renamed. Check the result with tools/delivery/privacy_scan.py"; fi
+if [ -z "${SYNC_HOST_NAMES:-}${SYNC_PC_OWNER:-}${SYNC_PRIVATE_WORDS:-}" ]; then echo "WARNING: no SYNC_HOST_NAMES, SYNC_PC_OWNER or SYNC_PRIVATE_WORDS set; names are not renamed. Check the result with tools/delivery/privacy_scan.py"; fi
 python3 "$REPO/tools/sync_privacy_rename.py" "$IN"
 
 # 4b. Superseded-rules notices. The studio copies of the skills do not carry the notices that this
