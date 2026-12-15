@@ -42,6 +42,11 @@ find "$IN" -name __pycache__ -prune -exec rm -rf {} +
 if [ -z "\${SYNC_HOST_NAMES:-}\${SYNC_PC_OWNER:-}\${SYNC_PRIVATE_WORDS:-}" ]; then echo "WARNING: no SYNC_HOST_NAMES, SYNC_PC_OWNER or SYNC_PRIVATE_WORDS set; names are not renamed. Check the result with tools/delivery/privacy_scan.py"; fi
 python3 "$REPO/tools/sync_privacy_rename.py" "$IN"
 
+# 4b. Superseded-rules notices. The studio copies of the skills do not carry the notices that this
+#     repository adds after each skill's frontmatter, so re-add them before the diff. Without this step
+#     a sync would report the notices as removed, and --apply would wipe them.
+python3 "$REPO/tools/apply_skill_notices.py" "$IN/skills"
+
 # 5. Diff docs and skills against the repository
 echo "== methodology and skills: changes against the repository =="
 diff -ruN "$REPO/methodology/playbook" "$IN/methodology/playbook" || true

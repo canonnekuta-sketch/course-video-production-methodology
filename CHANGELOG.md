@@ -10,3 +10,12 @@
 - Privacy edits: PC and machine names replaced by placeholders; private user names removed from scanner patterns
   and replaced by the PRIVACY_NAMES setting; host names in the v6 skill replaced by "recording host".
 - Added tools/sync_from_studio.sh and SYNC.md.
+
+## 2026-12-16: superseded-rules notices on the copied skills
+- Owner decision: keep the older rules in the repository, but mark them clearly as superseded by the playbook.
+- Added a "Superseded rules notice" after the YAML frontmatter of each copied SKILL.md: faceless-course-video,
+  storyboard-gate, instructor-narration, doodle-hand-whiteboard and technical-tutorial-production. Each notice
+  names the superseded rules, what replaces them, and says that methodology/playbook wins.
+- Stated the precedence plainly in README.md, AGENT_START.md and skills/README.md.
+- Added tools/apply_skill_notices.py and tools/skill-notices/. tools/sync_from_studio.sh now re-adds the notices
+  to the incoming skills before the diff, so a sync or --apply does not remove them. SYNC.md documents this.

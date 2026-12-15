@@ -53,8 +53,10 @@ flowchart TD
 
 ## Precedence
 The owner's latest decision first, then honesty and safety, then the numbered playbook documents, then older
-house skills only where the playbook is silent. Older skills still mention Ink Stock, a doodle hand, a spoken
-welcome and a 160 px strip; for this series the white canvas rules replace them.
+house skills only where the playbook is silent. The older skills in skills/ are kept, but each one carries a
+notice at the top marking the rules that the playbook supersedes, such as Ink Stock, the doodle hand, the spoken
+"welcome" opener and the 160 px strip. Where they conflict, methodology/playbook wins; for this series the white
+canvas rules replace them.
 
 ## Finished lessons
 Series Drive folder: https://drive.google.com/drive/folders/1Ocl2deRjfv6Q4LxPKFedrZdrFOGp28fv

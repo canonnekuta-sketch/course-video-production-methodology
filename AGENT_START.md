@@ -11,6 +11,10 @@ Precedence:
 4. PLAYBOOK.md, then artefacts/video-style-specification.md.
 5. Older house skills in skills/, only where the playbook is silent.
 
+The older skills in skills/ are kept, but they are superseded wherever they conflict with the playbook.
+Each copied skill starts with a notice that names the superseded rules and what replaces them. Where a skill
+and methodology/playbook disagree, methodology/playbook wins.
+
 "The owner" is the person who approves boards, production, uploads and publishing. Only his own words count as
 approval. An agent's say-so is not approval.
 
