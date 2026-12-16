@@ -238,3 +238,10 @@ teaching tension, not tricks.
 - Approval request log with outcomes and fallbacks.
 - Critic report from a fresh reader, rubric scores with one line of
   evidence each, and fixes applied before voice generation.
+
+## Prediction lock after ceiling probe (M37, G49)
+
+- The on-camera prediction is locked after the base-ceiling probe (M37, G49), not before it. The storyboard states the probe slice, row count, score and date, the trivial baseline, and the expected frozen-test scores for base and tuned models.
+- The prediction is never edited after tuned scores are seen. If the probe shows the base model already at or above about 85 percent on the primary metric, the storyboard must record the redesign or reframed claim before training, or the owner approval to train the original design anyway.
+- Trap and refusal prompts are storyboarded separately from the headline score, with the refusal training examples and counts that will be disclosed on camera.
+- A dataset-led lesson does not pass storyboard approval until the dataset licence gate is satisfied or the owner records a conditional route. See `methodology/dataset-licence-gate.md`.

@@ -10,7 +10,8 @@ lesson video with the same look, the same teaching standard and the same checks.
 | Path | Contents |
 |---|---|
 | AGENT_START.md | Ordered procedure from topic to delivered video, with gates, inputs, outputs and scripts |
-| methodology/ | House style (pure white canvas), narration rules, storyboard gate, QC gates G01 to G48, privacy, emulator and packaging rules |
+| methodology/ | House style (pure white canvas), narration rules, storyboard gate, QC gates G01 to G49, privacy, emulator and packaging rules |
+| methodology/dataset-licence-gate.md | Dataset licence gate: triangulate card, paper and upstream, confirm at direct source, strictest reading, stop on unresolved conflict |
 | methodology/SERIES-PLAYBOOK.md | Series production playbook: owner decisions, precedence, pipeline, conflict resolutions |
 | methodology/prep-brief-common.md | The prep brief used to prepare lessons up to boards waiting for approval |
 | methodology/playbook/ | The owner's video production playbook, documents 00 to 12, PLAYBOOK.md, artefacts (scripts, templates, mistakes register, gate, QR whiteboard sample notes) |
@@ -44,7 +45,7 @@ flowchart TD
   J --> K[Timeline from trigger phrases]
   K --> L[Render stills and highlights]
   L --> M[Loudness, mux, captions, archive old playable]
-  M --> N[QC gate G01 to G48 with evidence]
+  M --> N[QC gate G01 to G49 with evidence]
   N -- fail --> L
   N --> O[Checklist resource and HANDOFF]
   O --> P{Owner says yes to upload?}

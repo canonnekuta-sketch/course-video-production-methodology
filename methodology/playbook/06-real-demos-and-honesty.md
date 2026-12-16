@@ -237,3 +237,22 @@ A demo passes only when all of these hold:
 - Alignment manifest and QC report covering demo sentences, and
   learner-view watch notes for one demo result at normal speed with
   captions on.
+
+## Ceiling-and-refusal gate for training videos (M37, G49)
+
+Adopted 2026-12-14 after four measured runs: clear wins where the base model failed on format or routing, inconclusive results where it could already do the task, and refusal traps failed because nobody trained for them.
+
+1. Probe the base model before training on 30 to 50 development rows held out from training, never the frozen test, with the exact prompt, output contract and temperature 0. Record slice, rows, score and date. Dev rows never join training or the frozen test.
+2. Probe at or above about 85 percent on the primary metric: do not train as designed. Make the task genuinely harder or reframe the claim to format reliability, boundary behaviour or cost. Record the route before training. Training the original design anyway needs owner approval recorded.
+3. Lock the on-camera prediction after the probe. Never edit it after tuned scores are seen.
+4. Refusal or boundary traps shown on camera require refusal examples in training, counts disclosed, trap prompts never in training, trap results reported separately from the headline score.
+5. A difference interval including zero is stated as improvement not conclusive in title promise, narration, recap and description.
+6. Probe only inside a free session or another approved zero-cost route. Otherwise skip, harden the design against the trivial baseline, and disclose the skip.
+
+## Rainfall lessons on targets and baselines
+
+- Where a dataset target field disagrees with the ratio or function of its displayed inputs, withhold the original field, recompute the target from the displayed inputs, and use the original only as an agreement check. Disclose the disagreement and the recomputation on camera.
+- A rule baseline that is perfect by construction is stated plainly as perfect by construction. It is a sanity reference, not a competitor the model beat.
+- Eligibility filters, teaching bins and thresholds invented for the lesson are disclosed as ours, not official declarations.
+- Sampler or evaluation capacity failure: preserve partial predictions unchanged, stop cleanly, resume scoring missing rows only, and never quote partial scores as headline results.
+- Training restart or checkpoint recovery is disclosed in the log and, where it affects the run, in the video. Repeated steps are named.

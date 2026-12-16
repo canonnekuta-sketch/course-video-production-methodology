@@ -326,3 +326,15 @@ Do not:
 Acceptance criteria:
 - Candidates are listed as candidates only, with approval recorded
   before any Short is made or posted.
+
+## Verify platform state before reporting failure
+
+- Verify actual platform state before reporting an upload failed, restarting a run, or declaring a queue incomplete. A reporting failure is not an upload failure.
+- Check the playlist, watch page, caption track and thumbnail as published before acting on a worker report.
+- Never re-upload, delete or restart solely because a scheduled run reported no uploads. Confirm first, then repair only what is actually missing.
+- Pin exact caption, thumbnail and master filenames in upload instructions, naming superseded files as do-not-upload.
+
+## Attribution from licence evidence
+
+- Description attribution comes from the frozen licence evidence: source and contributor, dataset title and link, licence link, changes indicated.
+- Do not claim a licence version the dataset field does not state.

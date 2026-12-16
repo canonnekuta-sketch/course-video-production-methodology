@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-16: methodology improvements merge
+- Ceiling-and-refusal gate M37/G49 for training videos: base probe,
+  redesign or reframe at about 85 percent, prediction locked after
+  probe, refusal training where traps are shown.
+- Dataset licence gate: triangulate card, paper and upstream, confirm
+  at direct source, strictest reading, stop on unresolved conflict.
+- Rainfall lessons: withheld target field, recomputed target, rule
+  baseline honesty, sampler resume, restart disclosure.
+- MFA segmented cross-check, caption re-wrap identity verification,
+  G47 validators, blind-pass addendum, verify platform state before
+  reporting upload failure.
+- Register rows M35 and M36 added so M37 is contiguous.
+
 ## 2026-12-16: first import
 - Created the repository from the studio sources as they stood after Mobile QE lessons 4 to 9 were produced
   and uploaded to Drive.

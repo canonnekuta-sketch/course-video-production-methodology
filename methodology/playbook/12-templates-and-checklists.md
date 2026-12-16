@@ -442,3 +442,27 @@ Analytics records 7 and 28 days: [file names or none yet]
 
 Acceptance: every number, claim and gate item in QC traces to a named
 artefact in this index, and every named artefact exists.
+
+## Lesson brief template additions
+
+```text
+Dataset licence evidence: card, paper and upstream statements with
+URLs and dates; strictest reading; attribution line drafted;
+owner decision for any conflict:
+
+Training claim, if any: base-ceiling probe slice, rows, score, date
+(M37, G49), or disclosed zero-cost skip:
+Redesign or reframe route if probe at or above about 85 percent:
+Refusal training examples and counts, if traps will be shown:
+Prediction locked after probe, wording:
+```
+
+## QC checklist template additions
+
+```text
+- [ ] G47 validators run: package, audio, thumbnail, caption outputs filed
+- [ ] G49 ceiling-and-refusal evidence filed, or not applicable with reason
+- [ ] Blind visual pass findings reconciled against manifest verdicts
+- [ ] Caption file pinned by exact filename, superseded files named
+- [ ] Platform state verified before any failure report or restart
+```

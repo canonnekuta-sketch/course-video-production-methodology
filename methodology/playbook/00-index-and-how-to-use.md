@@ -55,7 +55,7 @@ document plus 00 before each stage.
 11. `10-package-thumbnail-upload.md` - title, thumbnail, description,
     chapters, unlisted-first upload, replacement order, analytics.
 12. `11-improvement-loop-and-mistakes.md` - loop, scorecard against
-    the previous video, mistakes register M01 to M34.
+    the previous video, mistakes register M01 to M37.
 13. `12-templates-and-checklists.md` - copyable brief, storyboard,
     critic, manifest, gate, scorecard, package and upload templates.
 

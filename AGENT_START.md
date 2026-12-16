@@ -30,12 +30,13 @@ Lesson folder layout (copy the example):
       production/         voice/, build/, resources/, qc-frames/, archive/, <slug>-playable.mp4, srt, vtt, QC.md, HANDOFF.md
 
 ## Stage 0. Prepare
-- Read methodology/playbook/artefacts/templates/mistakes-register-full.md (M01 to M34) and the previous lesson's QC.md.
+- Read methodology/playbook/artefacts/templates/mistakes-register-full.md (M01 to M37) and the previous lesson's QC.md.
 - Read methodology/prep-brief-common.md for the prep brief used for lessons 6 to 9.
 - Pull the series repo and keep the repo lesson title.
 - Output: a brief that cites the at-risk register IDs.
 
 ## Stage 1. Feasibility (G01)
+- Dataset-led lesson: satisfy methodology/dataset-licence-gate.md before feasibility sign-off and before any dataset download or training launch. Training video: run the ceiling-and-refusal probe (M37, G49) before training launch and lock the prediction after the probe.
 - Run the real demo before writing the script, several times plus a control where needed. Save commands, versions,
   inputs, outputs and date under feasibility/. Account for every output line.
 - Never claim native execution for a Python model.
@@ -82,7 +83,7 @@ Lesson folder layout (copy the example):
 - audio_caps.py archives the previous playable with a timestamp, muxes AAC with +faststart and writes SRT and VTT.
 - Never render from a board that is not approved.
 
-## Stage 8. QC (G01 to G48)
+## Stage 8. QC (G01 to G49)
 - Run tools/build/qc.py, monosize.py, overflow.py. Look at key frames and a contact sheet of the master.
 - Fill production/QC.md from templates/QC-template.md and the full gate
   methodology/playbook/artefacts/templates/pre-publish-gate-full.md. See methodology/qc-gates.md.

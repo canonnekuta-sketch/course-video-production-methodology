@@ -219,3 +219,20 @@ hold, with evidence filed in the QC report:
       verdicted; fails fixed and neighbours re-sampled.
 - [ ] Alignment report passes every sentence and is filed with manifest,
       frames, trigger sheets and word timestamps. No pass, no upload.
+
+## MFA cross-check, segmented, never whole-file
+
+Montreal Forced Aligner is an independent cross-check. Faster-whisper word timing remains the primary authority.
+
+- Run MFA in segments cut on faster-whisper word gaps longer than 0.7 seconds, with a custom dictionary for technical terms the stock dictionary lacks.
+- Flag every MFA and faster-whisper disagreement over 500 ms, especially trigger words and interpolated numbers or identifiers, for frame and waveform inspection.
+- Do not align the whole file in one MFA run. Silent demo pre-rolls compress and drift accumulates.
+- Do not chunk MFA on phrase caption boundaries; chunk heads corrupt. Segment on word gaps.
+- Do not replace faster-whisper timings wholesale because MFA paired more words. Resolve disagreements word by word with evidence.
+
+## Caption re-wrap with identity verification
+
+- Word-aligned captions may be re-wrapped to lines of about 42 characters for readability.
+- Re-wrapping must verify programmatically that wording and every cue start and end time are identical to the approved word-aligned file. Only line breaks change.
+- Pin the exact caption filename in the upload instructions, naming superseded phrase-timed and unwrapped files as do-not-upload.
+- Cue splitting at phrase boundaries is the fuller fix for long cues; re-wrap alone is not oversold as a complete caption fix.

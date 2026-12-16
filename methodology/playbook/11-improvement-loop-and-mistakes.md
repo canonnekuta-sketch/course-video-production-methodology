@@ -166,7 +166,7 @@ Do not:
 Acceptance: superseded wording grep is clean or fully marked, and the
 replacement rule is cited wherever the old lesson appeared.
 
-## 4. Register M01 to M34: mistake to permanent rule
+## 4. Register M01 to M37: mistake to permanent rule
 
 Read the full register for cause, check and status. This table is the
 index, not a substitute. Every entry needs evidence at the gate: a
@@ -209,6 +209,9 @@ with no evidence does not count as done.
 | M32 | Theory block then practical block | Interweave: concept, immediate practical demonstration, interpretation, next concept, practical check. Transitions are subject logic, not screen mechanics. Setup completeness and closing checklist still apply. |
 | M33 | Narration and screen out of alignment, highlight on wrong item | Alignment manifest before rendering, trigger word per reveal and highlight move, word timestamps as authority, result narration only after output visible, no leftover-output spoilers, frame sampling either side of trigger words, every sentence verdicted. No upload unless alignment report passes. |
 | M34 | Whiteboard pilot drifting to fake hand, stock doodles, camera drift | Whiteboard theory with visuals among text, own stroke draw-on from manifest and word timestamps, no hand, pen or pointer, free-flow writing, solid stable shapes, measured highlight covering whole section, black plus at most two accents per state, camera still while reading, real editor and terminal practical, judged against Vivid Paper same segment before any house-style change. |
+| M35 | Terminal excerpt dump spoils later results | Audit every demo still as readable text; mask, grey-withhold or crop any line narrated later until its sentence; headers never summarise an outcome early. |
+| M36 | Empty panel or highlight box before its content | Panel, card or highlight appears no earlier than its first content, on every surface; introductory sections carry real content, never an empty box. |
+| M37 | Training a task the base model can already do; traps nobody taught | Ceiling-and-refusal gate before training: probe base model on 30 to 50 dev rows held out from training, never the frozen test; at or above about 85 percent redesign harder or reframe claim; lock prediction after probe; refusal examples in training wherever traps are shown, disclosed on camera; interval including zero stated as not conclusive everywhere. Gate G49. |
 
 Acceptance criteria for the table:
 - Brief cites at-risk IDs from this table and the full register.
@@ -294,3 +297,7 @@ Acceptance criteria:
   check, files-read note and local test result.
 - Updates are re-audited before use, and the gate names the version
   that produced each QC result.
+
+## Evidence note for M37
+
+Four-run pattern: clear fine-tuning wins were format or routing failures in the base model; tasks it could already do ended inconclusive; refusal traps failed where training contained no refusal examples. The gate exists so a full production cycle does not end inconclusive by design.

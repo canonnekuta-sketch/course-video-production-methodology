@@ -2,7 +2,7 @@
 
 Nothing publishes on assertion. The pre-publish gate is copied into each
 video QC report and filled in there; the filled copy is the gate record.
-This doc summarises gate items G01 to G48, the validators, the overflow
+This doc summarises gate items G01 to G49, the validators, the overflow
 and blind visual passes, the learner-view watch, the re-render rule and
 the scorecard. Sources: pre-publish-gate.md, mistakes-register.md,
 continuous-improvement-check.md, video-workflow-qc skill.
@@ -175,7 +175,7 @@ watched at normal speed with captions on, notes filed.
 - G43: No meta-narration or AI telltales. Banned-phrase grep over the
   final script filed with zero hits or justified exceptions.
 
-### Reproducibility, structure, alignment, package QC, whiteboard (G44 to G48)
+### Reproducibility, structure, alignment, package QC, whiteboard (G44 to G49)
 
 - G44: Reproducible end to end where the lesson is a follow-along:
   prerequisites, exact versions and commands, data source and revision,
@@ -344,7 +344,7 @@ courtesy.
 QC passes only when all of the following hold:
 
 - [ ] Gate copied into the QC report with master file name, SHA-256,
-      duration and date; every item G01 to G48 evidenced with a file,
+      duration and date; every item G01 to G49 evidenced with a file,
       timestamp, measured value, grep result, script output or watch
       notes; no blank fields; no assertion-only evidence.
 - [ ] Exceptions listed with gate item, register entry, reason and who
@@ -371,3 +371,37 @@ QC passes only when all of the following hold:
 - [ ] Result stated as pass, fail, or pass with accepted exceptions.
       A fail blocks publishing. No exceptions, no blanks, no upload
       until the gate passes.
+
+## G47 validators
+
+- Package validator: title, description at or under 5,000 characters with no rejected characters, chapters valid, disclosure present, SRT monotonic, thumbnail at least 1280x720.
+- Audio QC: loudness about -16 LUFS on the final master, true peak at or below -1 dBTP, long silences explained.
+- Thumbnail audit: legible at 168 px wide, checked on a small-size contact sheet.
+- Caption QC: cue length and reading-speed flags reported; timing correctness and line readability are separate verdicts.
+- Retention is diagnostic only after about 100 views. No universal retention target for long lectures, and no format verdict from views alone.
+
+## G49 ceiling-and-refusal gate (M37)
+
+Checked before training on any training video:
+
+- Base-ceiling probe on 30 to 50 development rows held out from training, never the frozen test, exact prompt and temperature 0, with slice, rows, score and date recorded, or a disclosed zero-cost skip.
+- Probe at or above about 85 percent: redesign or reframe route recorded before training, or owner approval to train the original design.
+- Prediction locked after the probe and unchanged after tuned scores.
+- Traps shown means refusal examples in training, counts disclosed, traps separate from headline.
+- Interval including zero stated as improvement not conclusive in title, narration, recap and description.
+- Mark not applicable with reason for non-training videos and videos published before adoption.
+
+## Blind-pass addendum
+
+A blind visual pass, frames reviewed as a learner without script knowledge, is required before publishing. Known defect list:
+
+- Empty highlight box before its content, or a panel blank while narration speaks.
+- Images revealed as a vertical slice instead of fading in whole.
+- Partial-word text slices.
+- Demo framing where captions cover terminal prompt or output; unlabelled overlays.
+- Bars without values on the bar; unlabelled budget or summary bars.
+- Highlight boxes not covering the whole narrated section including labels.
+- Colour count above black plus two accents in one board state.
+- Flickering or misaligned drawn lines.
+
+Reconcile blind-pass findings against manifest verdicts. A blind finding on a row marked pass reopens that row.

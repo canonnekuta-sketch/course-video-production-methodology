@@ -1,6 +1,6 @@
 # Video Production Playbook, combined single-file version
 
-Paste this whole file into another AI as its production brief. It contains documents 00 to 12 in order. Reference videos, scripts, templates and examples are in the artefacts folder of the playbook package. Vivid Paper is the current house style; the whiteboard hybrid is an approved pilot, not yet house style.
+Paste this whole file into another AI as its production brief. It contains documents 00 to 12 in order. Reference videos, scripts, templates and examples are in the artefacts folder of the playbook package. Vivid Paper is the current house style; the whiteboard hybrid is an approved pilot, not yet house style. If this file disagrees with a numbered document, the numbered document wins.
 
 
 ---
@@ -62,7 +62,7 @@ document plus 00 before each stage.
 11. `10-package-thumbnail-upload.md` - title, thumbnail, description,
     chapters, unlisted-first upload, replacement order, analytics.
 12. `11-improvement-loop-and-mistakes.md` - loop, scorecard against
-    the previous video, mistakes register M01 to M34.
+    the previous video, mistakes register M01 to M37.
 13. `12-templates-and-checklists.md` - copyable brief, storyboard,
     critic, manifest, gate, scorecard, package and upload templates.
 
@@ -182,7 +182,6 @@ read. Freeze detection is a diagnostic, never a reason to move a slide.
   carried forward.
 - Stage artefacts named in documents 03 to 11, filed with the video.
 - A scorecard and, where needed, new register entries after publishing.
-
 
 ---
 
@@ -403,7 +402,6 @@ rendered imitation terminal or editor.
 - For the pilot: same-segment Vivid Paper render, cost per finished
   minute for both, and learner-watch notes for both versions.
 
-
 ---
 
 # 02 Teaching and script
@@ -612,7 +610,6 @@ it correctly. Keep the two forms separate and deliberate.
   terms.
 - Critic pass record from 03 showing guessed-step audit passed before
   voice generation.
-
 
 ---
 
@@ -857,6 +854,12 @@ teaching tension, not tricks.
 - Critic report from a fresh reader, rubric scores with one line of
   evidence each, and fixes applied before voice generation.
 
+## Prediction lock after ceiling probe (M37, G49)
+
+- The on-camera prediction is locked after the base-ceiling probe (M37, G49), not before it. The storyboard states the probe slice, row count, score and date, the trivial baseline, and the expected frozen-test scores for base and tuned models.
+- The prediction is never edited after tuned scores are seen. If the probe shows the base model already at or above about 85 percent on the primary metric, the storyboard must record the redesign or reframed claim before training, or the owner approval to train the original design anyway.
+- Trap and refusal prompts are storyboarded separately from the headline score, with the refusal training examples and counts that will be disclosed on camera.
+- A dataset-led lesson does not pass storyboard approval until the dataset licence gate is satisfied or the owner records a conditional route. See `methodology/dataset-licence-gate.md`.
 
 ---
 
@@ -1140,7 +1143,6 @@ A whiteboard segment passes only when all of these hold:
 - Authoring and render time per finished minute, for the pilot
   comparison against Vivid Paper.
 
-
 ---
 
 # 05 Vivid Paper slides
@@ -1369,7 +1371,6 @@ A Vivid Paper deck passes only when all of these hold:
   one slide-to-demo transition, one demo result and the recap.
 - For a pilot comparison, the Vivid Paper render of the same segment
   and authoring time per finished minute for both versions.
-
 
 ---
 
@@ -1613,6 +1614,24 @@ A demo passes only when all of these hold:
   learner-view watch notes for one demo result at normal speed with
   captions on.
 
+## Ceiling-and-refusal gate for training videos (M37, G49)
+
+Adopted 2026-12-14 after four measured runs: clear wins where the base model failed on format or routing, inconclusive results where it could already do the task, and refusal traps failed because nobody trained for them.
+
+1. Probe the base model before training on 30 to 50 development rows held out from training, never the frozen test, with the exact prompt, output contract and temperature 0. Record slice, rows, score and date. Dev rows never join training or the frozen test.
+2. Probe at or above about 85 percent on the primary metric: do not train as designed. Make the task genuinely harder or reframe the claim to format reliability, boundary behaviour or cost. Record the route before training. Training the original design anyway needs owner approval recorded.
+3. Lock the on-camera prediction after the probe. Never edit it after tuned scores are seen.
+4. Refusal or boundary traps shown on camera require refusal examples in training, counts disclosed, trap prompts never in training, trap results reported separately from the headline score.
+5. A difference interval including zero is stated as improvement not conclusive in title promise, narration, recap and description.
+6. Probe only inside a free session or another approved zero-cost route. Otherwise skip, harden the design against the trivial baseline, and disclose the skip.
+
+## Rainfall lessons on targets and baselines
+
+- Where a dataset target field disagrees with the ratio or function of its displayed inputs, withhold the original field, recompute the target from the displayed inputs, and use the original only as an agreement check. Disclose the disagreement and the recomputation on camera.
+- A rule baseline that is perfect by construction is stated plainly as perfect by construction. It is a sanity reference, not a competitor the model beat.
+- Eligibility filters, teaching bins and thresholds invented for the lesson are disclosed as ours, not official declarations.
+- Sampler or evaluation capacity failure: preserve partial predictions unchanged, stop cleanly, resume scoring missing rows only, and never quote partial scores as headline results.
+- Training restart or checkpoint recovery is disclosed in the log and, where it affects the run, in the video. Repeated steps are named.
 
 ---
 
@@ -1817,7 +1836,6 @@ filed in the QC report:
       regeneration; captions and slides keep correct written forms.
 - [ ] Banned-phrase grep over the final script filed with zero hits or
       justified exceptions; disclosure line present in the description.
-
 
 ---
 
@@ -2043,6 +2061,22 @@ hold, with evidence filed in the QC report:
 - [ ] Alignment report passes every sentence and is filed with manifest,
       frames, trigger sheets and word timestamps. No pass, no upload.
 
+## MFA cross-check, segmented, never whole-file
+
+Montreal Forced Aligner is an independent cross-check. Faster-whisper word timing remains the primary authority.
+
+- Run MFA in segments cut on faster-whisper word gaps longer than 0.7 seconds, with a custom dictionary for technical terms the stock dictionary lacks.
+- Flag every MFA and faster-whisper disagreement over 500 ms, especially trigger words and interpolated numbers or identifiers, for frame and waveform inspection.
+- Do not align the whole file in one MFA run. Silent demo pre-rolls compress and drift accumulates.
+- Do not chunk MFA on phrase caption boundaries; chunk heads corrupt. Segment on word gaps.
+- Do not replace faster-whisper timings wholesale because MFA paired more words. Resolve disagreements word by word with evidence.
+
+## Caption re-wrap with identity verification
+
+- Word-aligned captions may be re-wrapped to lines of about 42 characters for readability.
+- Re-wrapping must verify programmatically that wording and every cue start and end time are identical to the approved word-aligned file. Only line breaks change.
+- Pin the exact caption filename in the upload instructions, naming superseded phrase-timed and unwrapped files as do-not-upload.
+- Cue splitting at phrase boundaries is the fuller fix for long cues; re-wrap alone is not oversold as a complete caption fix.
 
 ---
 
@@ -2050,7 +2084,7 @@ hold, with evidence filed in the QC report:
 
 Nothing publishes on assertion. The pre-publish gate is copied into each
 video QC report and filled in there; the filled copy is the gate record.
-This doc summarises gate items G01 to G48, the validators, the overflow
+This doc summarises gate items G01 to G49, the validators, the overflow
 and blind visual passes, the learner-view watch, the re-render rule and
 the scorecard. Sources: pre-publish-gate.md, mistakes-register.md,
 continuous-improvement-check.md, video-workflow-qc skill.
@@ -2223,7 +2257,7 @@ watched at normal speed with captions on, notes filed.
 - G43: No meta-narration or AI telltales. Banned-phrase grep over the
   final script filed with zero hits or justified exceptions.
 
-### Reproducibility, structure, alignment, package QC, whiteboard (G44 to G48)
+### Reproducibility, structure, alignment, package QC, whiteboard (G44 to G49)
 
 - G44: Reproducible end to end where the lesson is a follow-along:
   prerequisites, exact versions and commands, data source and revision,
@@ -2392,7 +2426,7 @@ courtesy.
 QC passes only when all of the following hold:
 
 - [ ] Gate copied into the QC report with master file name, SHA-256,
-      duration and date; every item G01 to G48 evidenced with a file,
+      duration and date; every item G01 to G49 evidenced with a file,
       timestamp, measured value, grep result, script output or watch
       notes; no blank fields; no assertion-only evidence.
 - [ ] Exceptions listed with gate item, register entry, reason and who
@@ -2420,6 +2454,39 @@ QC passes only when all of the following hold:
       A fail blocks publishing. No exceptions, no blanks, no upload
       until the gate passes.
 
+## G47 validators
+
+- Package validator: title, description at or under 5,000 characters with no rejected characters, chapters valid, disclosure present, SRT monotonic, thumbnail at least 1280x720.
+- Audio QC: loudness about -16 LUFS on the final master, true peak at or below -1 dBTP, long silences explained.
+- Thumbnail audit: legible at 168 px wide, checked on a small-size contact sheet.
+- Caption QC: cue length and reading-speed flags reported; timing correctness and line readability are separate verdicts.
+- Retention is diagnostic only after about 100 views. No universal retention target for long lectures, and no format verdict from views alone.
+
+## G49 ceiling-and-refusal gate (M37)
+
+Checked before training on any training video:
+
+- Base-ceiling probe on 30 to 50 development rows held out from training, never the frozen test, exact prompt and temperature 0, with slice, rows, score and date recorded, or a disclosed zero-cost skip.
+- Probe at or above about 85 percent: redesign or reframe route recorded before training, or owner approval to train the original design.
+- Prediction locked after the probe and unchanged after tuned scores.
+- Traps shown means refusal examples in training, counts disclosed, traps separate from headline.
+- Interval including zero stated as improvement not conclusive in title, narration, recap and description.
+- Mark not applicable with reason for non-training videos and videos published before adoption.
+
+## Blind-pass addendum
+
+A blind visual pass, frames reviewed as a learner without script knowledge, is required before publishing. Known defect list:
+
+- Empty highlight box before its content, or a panel blank while narration speaks.
+- Images revealed as a vertical slice instead of fading in whole.
+- Partial-word text slices.
+- Demo framing where captions cover terminal prompt or output; unlabelled overlays.
+- Bars without values on the bar; unlabelled budget or summary bars.
+- Highlight boxes not covering the whole narrated section including labels.
+- Colour count above black plus two accents in one board state.
+- Flickering or misaligned drawn lines.
+
+Reconcile blind-pass findings against manifest verdicts. A blind finding on a row marked pass reopens that row.
 
 ---
 
@@ -2752,6 +2819,17 @@ Acceptance criteria:
 - Candidates are listed as candidates only, with approval recorded
   before any Short is made or posted.
 
+## Verify platform state before reporting failure
+
+- Verify actual platform state before reporting an upload failed, restarting a run, or declaring a queue incomplete. A reporting failure is not an upload failure.
+- Check the playlist, watch page, caption track and thumbnail as published before acting on a worker report.
+- Never re-upload, delete or restart solely because a scheduled run reported no uploads. Confirm first, then repair only what is actually missing.
+- Pin exact caption, thumbnail and master filenames in upload instructions, naming superseded files as do-not-upload.
+
+## Attribution from licence evidence
+
+- Description attribution comes from the frozen licence evidence: source and contributor, dataset title and link, licence link, changes indicated.
+- Do not claim a licence version the dataset field does not state.
 
 ---
 
@@ -2923,7 +3001,7 @@ Do not:
 Acceptance: superseded wording grep is clean or fully marked, and the
 replacement rule is cited wherever the old lesson appeared.
 
-## 4. Register M01 to M34: mistake to permanent rule
+## 4. Register M01 to M37: mistake to permanent rule
 
 Read the full register for cause, check and status. This table is the
 index, not a substitute. Every entry needs evidence at the gate: a
@@ -2966,6 +3044,9 @@ with no evidence does not count as done.
 | M32 | Theory block then practical block | Interweave: concept, immediate practical demonstration, interpretation, next concept, practical check. Transitions are subject logic, not screen mechanics. Setup completeness and closing checklist still apply. |
 | M33 | Narration and screen out of alignment, highlight on wrong item | Alignment manifest before rendering, trigger word per reveal and highlight move, word timestamps as authority, result narration only after output visible, no leftover-output spoilers, frame sampling either side of trigger words, every sentence verdicted. No upload unless alignment report passes. |
 | M34 | Whiteboard pilot drifting to fake hand, stock doodles, camera drift | Whiteboard theory with visuals among text, own stroke draw-on from manifest and word timestamps, no hand, pen or pointer, free-flow writing, solid stable shapes, measured highlight covering whole section, black plus at most two accents per state, camera still while reading, real editor and terminal practical, judged against Vivid Paper same segment before any house-style change. |
+| M35 | Terminal excerpt dump spoils later results | Audit every demo still as readable text; mask, grey-withhold or crop any line narrated later until its sentence; headers never summarise an outcome early. |
+| M36 | Empty panel or highlight box before its content | Panel, card or highlight appears no earlier than its first content, on every surface; introductory sections carry real content, never an empty box. |
+| M37 | Training a task the base model can already do; traps nobody taught | Ceiling-and-refusal gate before training: probe base model on 30 to 50 dev rows held out from training, never the frozen test; at or above about 85 percent redesign harder or reframe claim; lock prediction after probe; refusal examples in training wherever traps are shown, disclosed on camera; interval including zero stated as not conclusive everywhere. Gate G49. |
 
 Acceptance criteria for the table:
 - Brief cites at-risk IDs from this table and the full register.
@@ -3052,6 +3133,9 @@ Acceptance criteria:
 - Updates are re-audited before use, and the gate names the version
   that produced each QC result.
 
+## Evidence note for M37
+
+Four-run pattern: clear fine-tuning wins were format or routing failures in the base model; tasks it could already do ended inconclusive; refusal traps failed where training contained no refusal examples. The gate exists so a full production cycle does not end inconclusive by design.
 
 ---
 
@@ -3499,3 +3583,27 @@ Analytics records 7 and 28 days: [file names or none yet]
 
 Acceptance: every number, claim and gate item in QC traces to a named
 artefact in this index, and every named artefact exists.
+
+## Lesson brief template additions
+
+```text
+Dataset licence evidence: card, paper and upstream statements with
+URLs and dates; strictest reading; attribution line drafted;
+owner decision for any conflict:
+
+Training claim, if any: base-ceiling probe slice, rows, score, date
+(M37, G49), or disclosed zero-cost skip:
+Redesign or reframe route if probe at or above about 85 percent:
+Refusal training examples and counts, if traps will be shown:
+Prediction locked after probe, wording:
+```
+
+## QC checklist template additions
+
+```text
+- [ ] G47 validators run: package, audio, thumbnail, caption outputs filed
+- [ ] G49 ceiling-and-refusal evidence filed, or not applicable with reason
+- [ ] Blind visual pass findings reconciled against manifest verdicts
+- [ ] Caption file pinned by exact filename, superseded files named
+- [ ] Platform state verified before any failure report or restart
+```
