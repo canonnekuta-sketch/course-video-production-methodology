@@ -29,8 +29,27 @@ a doodle hand, a spoken "Welcome to", or a 160 px bottom strip, that older rule 
 ## Type and drawing
 - IBM Plex Sans for labels and text, IBM Plex Mono for code and commands. No handwriting font.
 - Code and mono text at least 22 px. Lesson 09 raised board 05 from 21 px to 22 px in production.
-- No hand, pen, pointer, marker tip or dot. Lesson frames are still slides; only silent highlights change.
+- No hand, pen, pointer, marker tip or dot.
+- Frames are still while they are read; selective motion is allowed only where it teaches. See Motion below.
 - No gradients, no stock doodles, no clip art.
+
+## Motion (reconciled with playbook 01 and 04)
+- Still while read: a frame stays completely still while it is being read. No pan, zoom, drift, Ken Burns, crop
+  animation or background motion, and title and body keep their position for the whole panel.
+- Motion only where it teaches: board draw-ons, diagram tokens along drawn links, syntax-synced diagram updates,
+  state transitions, row reveals, highlighted diffs, silent highlights and proof-line or pop-out callouts. A callout
+  is itself stable while it is read.
+- Camera moves only between ideas: slow, eased pans or zooms as transitions between ideas (for example a roadmap
+  transition at a chapter boundary) and the final zoom-out recap, inside board segments only.
+- Optional flow patterns that use this motion are described in visual-flow-patterns.md.
+
+## Demos and split screen
+- Real demos (emulator captures, terminal or IDE runs, live app proofs) run full screen on their own whenever the
+  viewer needs full readability, real UI detail, or undivided focus on the live proof. Do not squeeze a demo into a
+  slideshow panel or mix it into a multi-zone board.
+- Split screen and multi-zone layouts are situational and opt-in, never a default. Use them only when side by side
+  directly teaches causality or contrast, and only while everything stays readable.
+- After a full-screen demo, return to the board to record the result and its interpretation.
 
 ## Highlights
 - One silent highlight at a time: pale tint wash plus a rounded outline in the item's accent.
@@ -52,3 +71,7 @@ numbers, chapter lists, AI or production talk, footer brand, em dashes or en das
 
 ## CSS
 The shared CSS and HTML helpers are in templates/white-canvas/. They come from lesson 09 storyboard/src.
+templates/white-canvas/visual_flow_helpers.py adds optional helpers for the flow patterns.
+
+## Visual flow patterns
+Optional, additive patterns for animation and layout flow: methodology/visual-flow-patterns.md.

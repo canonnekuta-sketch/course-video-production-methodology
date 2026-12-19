@@ -71,6 +71,7 @@
         "captions": {"type": "string"}
       }
     },
+    "visual_flow_patterns": {"type": "string", "description": "Optional. Note of which optional flow patterns from methodology/visual-flow-patterns.md this chapter uses, if any. Real demos default to full screen; split screen only where side by side teaches causality or contrast."},
     "lessons": {"type": "array", "items": {"type": "object"}}
   },
   "$defs": {
