@@ -51,6 +51,9 @@ Lesson folder layout (copy the example):
 - Follow methodology/storyboard-gate.md.
 - Inherit the previous world-state; keep canvas #FFFFFF, ink #161616, the five meaning colours, voice and delivery.
 - Panels: title, diagram, one claim, plus highlight target, trigger words, forbidden visible content, transition reason.
+- Optional: consider the additive flow patterns in methodology/visual-flow-patterns.md. Board real demos full screen
+  on their own by default; use split screen or multi-zone staging only where side by side teaches causality or
+  contrast. Declare any pattern used with the optional board fields.
 - Render frames at 1920x1080 and the contact sheet; run tools/storyboard/qc_frames.py.
 - Show the contact sheet. status "waiting", render_allowed false. Stop until the owner approves.
 - When panels change after approval, show old next to new.

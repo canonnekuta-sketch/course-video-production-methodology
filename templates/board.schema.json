@@ -20,6 +20,7 @@
     "numbers_lock": {"type": "string"},
     "selective_motion": {"type": "string"},
     "production_approval": {"type": "string"},
+    "recurring_failure_case": {"type": "object", "description": "Optional. One tiny reproducible failure carried across chapters so each new safeguard earns its place.", "properties": {"name": {"type": "string", "description": "Short name"}, "source": {"type": "string", "description": "Evidence file"}, "appears_in": {"type": "array", "items": {"type": "string"}, "description": "Panel ids"}}},
     "panels": {
       "type": "array",
       "items": {
@@ -46,6 +47,14 @@
           "script_paragraphs": {"type": "string"},
           "status": {"type": "string"},
           "render_allowed": {"type": "boolean"},
+          "demo_staging": {"enum": ["full_screen", "split_contrast"], "description": "Optional. How a demo panel is staged. Omitted or full_screen: the real demo runs full screen on its own (the default). split_contrast only when side by side teaches causality or contrast and stays readable; give the reason in split_proof.reason or spatial_zones.reason. See methodology/visual-flow-patterns.md."},
+          "spatial_zones": {"type": "object", "description": "Optional. Persistent 3-zone layout for a board stretch: code or config left, system diagram center, result or status right. Opt-in, never a default; not for real demos that need the full frame.", "properties": {"left": {"type": "string", "description": "Left zone content"}, "center": {"type": "string", "description": "Center zone content"}, "right": {"type": "string", "description": "Right zone content"}, "active": {"enum": ["left", "center", "right"]}, "reason": {"type": "string", "description": "Why side by side teaches here"}}},
+          "code_to_diagram_links": {"type": "array", "description": "Optional. Syntax-synced causality: a code or config line and the diagram element it controls, updated on the same beat.", "items": {"type": "object", "properties": {"code": {"type": "string", "description": "Code or config line"}, "target": {"type": "string", "description": "Diagram node, arrow or UI element"}, "trigger_words": {"type": "string", "description": "Spoken words at which the link lands"}}}},
+          "system_state_transitions": {"type": "array", "description": "Optional. Token moving along a path and its state. Direct technical labels only.", "items": {"type": "object", "properties": {"token": {"type": "string", "description": "What travels"}, "path": {"type": "string", "description": "Source to target"}, "state": {"enum": ["passing", "blocked", "skipped", "ephemeral", "reverted"]}, "label": {"type": "string", "description": "Visible label"}}}},
+          "terminal_popouts": {"type": "array", "description": "Optional. Proof lines lifted from real saved output into mono callout cards of at least 22 px.", "items": {"type": "object", "properties": {"source": {"type": "string", "description": "Saved output file"}, "proof_lines": {"type": "array", "items": {"type": "string"}, "description": "Exact lines copied from saved output"}}}},
+          "split_proof": {"type": "object", "description": "Optional. Same input, two outcomes, side by side. Use only when the contrast is the claim and both sides stay readable.", "properties": {"left": {"type": "string", "description": "Left outcome"}, "right": {"type": "string", "description": "Right outcome"}, "same_input": {"type": "string", "description": "The shared input"}, "reason": {"type": "string", "description": "What the contrast teaches"}}},
+          "roadmap_transition": {"type": "object", "description": "Optional. Chapter boundary roadmap move: zoom out, check off, dim, shift, zoom in. Between ideas only.", "properties": {"from": {"type": "string", "description": "Completed block"}, "to": {"type": "string", "description": "Next block"}}},
+          "stress_test_replay": {"type": "object", "description": "Optional. End-of-lesson replay of earlier failure cases into the finished system, before the checklist.", "properties": {"cases": {"type": "array", "items": {"type": "string"}}, "table": {"type": "string", "description": "Summary table columns, for example Problem | Fix | Code/Config"}}},
           "evidence": {"type": ["string", "null"]},
           "placeholder": {"type": "boolean"}
         }

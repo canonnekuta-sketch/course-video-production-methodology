@@ -35,3 +35,20 @@ No playable is rendered from a draft or waiting board. The board is approved fir
 
 ## Reject a panel that is
 a word list, a slogan over icons, a title with no drawing, or a metaphor standing in for the mechanism.
+
+## Optional visual flow patterns
+- methodology/visual-flow-patterns.md lists optional, additive patterns (spatial zones, syntax-synced code to
+  diagram links, roadmap transitions, terminal pop-out callouts, state and path vocabulary, same-input two-outcome
+  splits, a recurring failure case, and an end-of-lesson stress-test replay with a cheat sheet). Use one only when it
+  makes a beat clearer.
+- Real demos (emulator captures, terminal or IDE runs, live app proofs) are boarded full screen on their own by
+  default. Split screen and multi-zone staging are situational, never a default, and are used only when side by side
+  directly teaches causality or contrast and stays readable. After a full-screen demo, board the return to the board
+  where the result and interpretation are recorded.
+- A board may declare the patterns it uses with optional fields in templates/board.schema.json:
+  board level `recurring_failure_case`; panel level `demo_staging` (`"full_screen"`, the default when omitted, or
+  `"split_contrast"`), `spatial_zones`, `code_to_diagram_links`, `system_state_transitions`, `terminal_popouts`,
+  `split_proof`, `roadmap_transition` and `stress_test_replay`. Boards without these fields stay valid.
+- A panel with `demo_staging: "split_contrast"` names the contrast it teaches in `split_proof.reason` or
+  `spatial_zones.reason`. Check this when reviewing the board.
+- These fields do not change approval: the owner still approves the board from the contact sheet.

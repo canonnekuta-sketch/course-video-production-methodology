@@ -11,6 +11,7 @@ lesson video with the same look, the same teaching standard and the same checks.
 |---|---|
 | AGENT_START.md | Ordered procedure from topic to delivered video, with gates, inputs, outputs and scripts |
 | methodology/ | House style (pure white canvas), narration rules, storyboard gate, QC gates G01 to G48, privacy, emulator and packaging rules |
+| methodology/visual-flow-patterns.md | Optional, additive animation and layout flow patterns, with the rule that real demos run full screen and split screen is used only where needed |
 | methodology/SERIES-PLAYBOOK.md | Series production playbook: owner decisions, precedence, pipeline, conflict resolutions |
 | methodology/prep-brief-common.md | The prep brief used to prepare lessons up to boards waiting for approval |
 | methodology/playbook/ | The owner's video production playbook, documents 00 to 12, PLAYBOOK.md, artefacts (scripts, templates, mistakes register, gate, QR whiteboard sample notes) |
@@ -23,8 +24,10 @@ lesson video with the same look, the same teaching standard and the same checks.
 
 ## The look in one paragraph
 Pure white #FFFFFF board, ink #161616, IBM Plex Sans and IBM Plex Mono, five meaning colours (blue input,
-green success, red failed, orange runs, purple recap), at most two accents per board, still slides with silent
-highlights, no hand or pointer, bottom 200 px clear. Voice: Fish Audio Sophia, s3-pro, speed 0.9. Details in
+green success, red failed, orange runs, purple recap), at most two accents per board, frames still while read, with silent
+highlights and selective motion only where it teaches, no hand or pointer, bottom 200 px clear. Real demos run
+full screen on their own; split screen is used only where side by side teaches causality or contrast. Optional flow
+patterns: methodology/visual-flow-patterns.md. Voice: Fish Audio Sophia, s3-pro, speed 0.9. Details in
 methodology/house-style.md.
 
 ## Pipeline
